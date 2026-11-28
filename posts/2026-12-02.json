@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-02",
+ "content": {
+  "type": "image",
+  "image": "media/posts/2026-12-02-christ-mistakes.png",
+  "yt_image": "media/posts/2026-12-02-christ-mistakes-yt.png",
+  "made": "templates/cards/week-samples.html?v=omr (approved 29 Nov)"
+ },
+ "caption": "5 mistakes that cost marks in the CHRIST BBA test on 5 Dec 👇\n\n1. Spending 2 minutes on one question. You get about 45 seconds each.\n2. Skipping GK and Accounting. That is 30 of 120 marks.\n3. Guessing everything. 4 wrong answers cancel 1 right one.\n4. Never taking a full 90-minute mock. Speed only comes from real timing.\n5. Not checking your slot. Admit cards come out on 3 Dec at 11 PM.\n\nFix number 4 today: our CHRIST University Test Series has 10 full mocks on the real pattern for ₹999, and your first mock is free on ipmcareer.com.\n\nSave this and send it to a friend writing CHRIST 📌\n\n#ChristUniversity #BBA2027 #ChristEntranceTest #IPMCareers",
+ "claims": [
+  {
+   "text": "120 Qs, 90 min, -0.25, GK 20 + Accounting 10",
+   "source": "CHRIST-CUET guidelines and test pattern 2027 PDF (christuniversity.in), checked 21 Nov 2026"
+  },
+  {
+   "text": "admit card 3 Dec 11 PM",
+   "source": "christuniversity.in selection process dates 2027"
+  },
+  {
+   "text": "Test Series ₹999, 10 mocks, free mock",
+   "source": "ipmcareer.com course page, checked 26 Nov 2026"
+  }
+ ]
+}
