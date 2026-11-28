@@ -1,0 +1,65 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Samples for 1 to 5 Dec 2026 posts (1080x1350), one fresh look each: ?v=kit | omr | cards | lock -->
+<style>
+@font-face { font-family: Inter; src: url(../../public/fonts/inter.woff2); font-weight: 100 900; }
+@font-face { font-family: Fraunces; src: url(../../public/fonts/fraunces.woff2); font-weight: 100 900; }
+@font-face { font-family: Hand; src: url(../../public/fonts/shantell-sans.woff2); font-weight: 300 800; }
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden;font-family:Inter,"Noto Color Emoji",sans-serif}
+</style></head><body><div id="s" style="position:absolute;inset:0"></div>
+<script>
+const v=new URLSearchParams(location.search).get('v');const s=document.getElementById('s');
+if(v==='kit'){
+ s.innerHTML=`<div style="position:absolute;inset:0;background:radial-gradient(1200px 900px at 50% 40%,#ECE9E4,#CFCAC2)"></div>
+ <div style="position:absolute;left:60px;right:60px;top:60px;font:800 58px/1.08 Fraunces;color:#1d1b19">Free for every IIM B UGAT<br>aspirant preparing for the interview 👇</div>
+ <div style="position:absolute;left:210px;top:270px;width:640px;height:860px;background:#FBF8F1;border-radius:6px 14px 14px 6px;transform:rotate(-4deg);box-shadow:-18px 30px 50px rgba(0,0,0,.28),inset 18px 0 0 #E8E1D2">
+  ${[...Array(15)].map((_,i)=>`<div style="position:absolute;left:-10px;top:${40+i*54}px;width:30px;height:18px;border-radius:9px;border:5px solid #888;background:transparent"></div>`).join('')}
+  <div style="position:absolute;left:70px;right:50px;top:60px">
+   <img src="../../public/brand/logo-full.png" style="height:56px">
+   <div style="margin-top:46px;font:800 26px Inter;letter-spacing:.14em;color:#893783">INTERVIEW STARTER KIT</div>
+   <div style="margin-top:12px;font:800 64px/1.02 Fraunces;color:#1d1b19">IIM Bangalore<br>UG interview</div>
+   <div style="margin-top:28px;height:4px;width:120px;background:#F5C451"></div>
+   <div style="margin-top:34px;font:500 31px/1.55 Inter;color:#3a3633">
+    ① What IIM B's own FAQ says<br>&nbsp;&nbsp;&nbsp;&nbsp;the interview checks<br>② 25 questions to prepare<br>③ "Tell me about yourself"<br>&nbsp;&nbsp;&nbsp;&nbsp;in 60 seconds<br>④ Mock interview checklist</div>
+   <div style="position:absolute;left:0;top:700px;font:600 22px Inter;color:#8a847c">ipmcareer.com · Edition 2026</div>
+  </div></div>
+ <div style="position:absolute;right:40px;top:1000px;width:300px;height:270px;background:#FFE27A;transform:rotate(5deg);box-shadow:0 14px 24px rgba(0,0,0,.25);padding:30px 28px;font:800 44px/1.15 Hand;color:#2E2400">Comment<br>"KIT" 👇<div style="font:600 29px/1.3 Hand;margin-top:12px">we'll DM it to you, free</div></div>`;
+}
+if(v==='omr'){
+ const bub=(r,c,on)=>`<div style="position:absolute;left:${560+c*62}px;top:${300+r*52}px;width:38px;height:38px;border-radius:50%;border:3px solid #E39AA6;background:${on?'#2b2b2b':'transparent'}"></div>`;
+ let g='';for(let r=0;r<17;r++){for(let c=0;c<4;c++)g+=bub(r,c,(r*7+c*3)%5===0&&c===(r%4));g+=`<div style="position:absolute;left:510px;top:${306+r*52}px;font:700 22px Inter;color:#D46A7E">${r+41}</div>`;}
+ const notes=[['Stuck on one question for 2 minutes.','You get about 45 seconds each.'],['Walking in with zero GK and Accounting.','That is 30 of 120 marks.'],['Guessing every question you don\'t know.','4 wrong answers cancel 1 right one.'],['Never taking a full 90-minute mock.','Speed only comes from real timing.'],['Not checking the admit card slot.','It comes out 3 Dec, 11 PM.']];
+ s.innerHTML=`<div style="position:absolute;inset:0;background:#d9d4cb"></div>
+ <div style="position:absolute;left:40px;top:40px;width:1000px;height:1270px;background:#FFFDF8;transform:rotate(1deg);box-shadow:0 20px 40px rgba(0,0,0,.2)">
+  <div style="position:absolute;left:0;right:0;top:0;height:200px;border-bottom:3px solid #E39AA6;padding:36px 50px">
+   <div style="font:800 24px Inter;color:#D46A7E;letter-spacing:.12em">ANSWER SHEET · CHRIST BBA ENTRANCE TEST PRACTICE</div>
+   <div style="margin-top:16px;font:800 56px/1.05 Fraunces;color:#1d1b19">5 mistakes that cost marks</div></div>
+  ${g}
+  <div style="position:absolute;left:40px;top:250px;width:430px">${notes.map((n,i)=>`<div style="margin-bottom:22px;transform:rotate(${i%2?1:-1.5}deg)"><div style="font:800 31px/1.12 Hand;color:#C8312B"><span style="display:inline-block;width:48px;height:48px;border:4px solid #C8312B;border-radius:50%;text-align:center;line-height:40px;margin-right:10px;font-size:28px">${i+1}</span>${n[0]}</div><div style="font:600 25px/1.25 Hand;color:#1F3A8A;margin:4px 0 0 62px">${n[1]}</div></div>`).join('')}</div>
+  <div style="position:absolute;left:50px;right:50px;bottom:40px;display:flex;justify-content:space-between;align-items:center"><span style="font:700 26px Inter;color:#6b665f">Test: 5 Dec · +1 / −0.25</span><span style="font:800 28px Inter;background:#1d1b19;color:#FFE27A;padding:12px 24px;border-radius:999px">Free CHRIST mock: ipmcareer.com</span></div>
+ </div>`;
+}
+if(v==='cards'){
+ const qs=['Tell me about yourself.','Why IIM Bangalore\'s UG programme?','Why this course after Class 12?','What did you do beyond studies?','What is your biggest weakness?','A news story you followed recently?','Explain your favourite subject simply.','Where do you see yourself in 5 years?','Tell us about a time you failed.','Do you have any questions for us?'];
+ s.innerHTML=`<div style="position:absolute;inset:0;background:#2F3B3A"></div><div style="position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 2px,transparent 2px 6px)"></div>
+ <div style="position:absolute;left:60px;right:60px;top:60px;font:800 60px/1.06 Fraunces;color:#fff">10 questions to prepare for<br>your <span style="color:#F5C451">IIM B interview</span></div>
+ <div style="position:absolute;left:150px;top:300px;width:800px;height:900px;background:#F4F0E6;transform:rotate(6deg);box-shadow:0 20px 40px rgba(0,0,0,.35)"></div>
+ <div style="position:absolute;left:120px;top:290px;width:820px;height:920px;background:#FAF7EF;transform:rotate(-3deg);box-shadow:0 20px 40px rgba(0,0,0,.35)"></div>
+ <div style="position:absolute;left:110px;top:280px;width:860px;height:940px;background:#FFFEFA;transform:rotate(1deg);box-shadow:0 24px 50px rgba(0,0,0,.4);background-image:linear-gradient(#FFFEFA 0 110px,transparent 110px),repeating-linear-gradient(transparent 0 80px,#B9D3EA 80px 82px);padding:36px 50px">
+  <div style="position:absolute;left:0;right:0;top:108px;height:3px;background:#E9A3A3"></div>
+  <div style="font:800 34px Hand;color:#C8312B">Q1 to Q10 · say each answer out loud</div>
+  <div style="margin-top:46px">${qs.map((q,i)=>`<div style="height:80px;display:flex;align-items:flex-end;padding-bottom:12px;font:600 33px Hand;color:#1F3A8A"><b style="width:62px;color:#893783">${i+1}.</b>${q}</div>`).join('')}</div></div>
+ <div style="position:absolute;left:60px;right:60px;bottom:44px;display:flex;justify-content:space-between;align-items:center"><span style="font:600 26px Inter;color:#cfd8d6">Practise all 10 with IIM alumni panels</span><span style="font:800 28px Inter;background:#F5C451;color:#1d1b19;padding:12px 24px;border-radius:999px">₹99 PI batch · Comment "PI"</span></div>`;
+}
+if(v==='lock'){
+ const N=(app,icon,t,b,when)=>`<div style="background:rgba(245,245,245,.78);backdrop-filter:blur(20px);border-radius:34px;padding:24px 28px;margin-bottom:18px;display:flex;gap:22px"><div style="flex:0 0 66px;height:66px;border-radius:16px;background:${icon[1]};display:flex;align-items:center;justify-content:center;font-size:38px">${icon[0]}</div><div style="flex:1"><div style="display:flex;justify-content:space-between;font:600 26px Inter;color:#555"><span>${app}</span><span>${when}</span></div><div style="font:700 32px Inter;color:#111;margin-top:4px">${t}</div><div style="font:400 30px/1.3 Inter;color:#222;margin-top:2px">${b}</div></div></div>`;
+ s.innerHTML=`<img src="../../out/christ/campus-src.jpg" style="position:absolute;inset:-40px;width:1160px;height:1430px;object-fit:cover;filter:blur(14px) brightness(.62) saturate(1.1)">
+ <div style="position:absolute;left:0;right:0;top:70px;text-align:center;color:#fff"><div style="font:600 34px Inter;opacity:.9">Saturday, 5 December</div><div style="font:300 200px/1 Inter;letter-spacing:-4px">7:30</div></div>
+ <div style="position:absolute;left:50px;right:50px;top:420px">
+  ${N('Calendar',['📅','#fff'],'CHRIST Entrance Test today','Carry your e-admit card. Check your slot time.','now')}
+  ${N('Mom',['❤️','#FFE0E6'],'All the best beta 🤞','Breakfast kar ke jaana, and don\'t panic.','2m ago')}
+  ${N('IPM Careers',['🎯','#F5C451'],'After the test, don\'t stop','Next: Skill Assessment, Micro Presentation and PI, 11 to 13 Dec. Start prep tonight.','5m ago')}
+ </div>
+ <div style="position:absolute;left:0;right:0;bottom:60px;text-align:center;font:800 54px Inter;color:#fff;text-shadow:0 4px 18px rgba(0,0,0,.5)">All the best, CHRIST aspirants 💜</div>`;
+}
+</script></body></html>
