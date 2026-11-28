@@ -26,17 +26,17 @@ if(v==='kit'){
  <div style="position:absolute;right:40px;top:1000px;width:300px;height:270px;background:#FFE27A;transform:rotate(5deg);box-shadow:0 14px 24px rgba(0,0,0,.25);padding:30px 28px;font:800 44px/1.15 Hand;color:#2E2400">Comment<br>"KIT" 👇<div style="font:600 29px/1.3 Hand;margin-top:12px">we'll DM it to you, free</div></div>`;
 }
 if(v==='omr'){
- const bub=(r,c,on)=>`<div style="position:absolute;left:${560+c*62}px;top:${300+r*52}px;width:38px;height:38px;border-radius:50%;border:3px solid #E39AA6;background:${on?'#2b2b2b':'transparent'}"></div>`;
- let g='';for(let r=0;r<17;r++){for(let c=0;c<4;c++)g+=bub(r,c,(r*7+c*3)%5===0&&c===(r%4));g+=`<div style="position:absolute;left:510px;top:${306+r*52}px;font:700 22px Inter;color:#D46A7E">${r+41}</div>`;}
- const notes=[['Stuck on one question for 2 minutes.','You get about 45 seconds each.'],['Walking in with zero GK and Accounting.','That is 30 of 120 marks.'],['Guessing every question you don\'t know.','4 wrong answers cancel 1 right one.'],['Never taking a full 90-minute mock.','Speed only comes from real timing.'],['Not checking the admit card slot.','It comes out 3 Dec, 11 PM.']];
+ const bub=(r,c,on)=>`<div style="position:absolute;left:${700+c*64}px;top:${330+r*86}px;width:40px;height:40px;border-radius:50%;border:3px solid #EDB9C2;background:${on?'#3a3a3a':'transparent'}"></div>`;
+ let g='';for(let r=0;r<9;r++){for(let c=0;c<4;c++)g+=bub(r,c,c===[1,3,0,2,1,0,3,2,0][r]);g+=`<div style="position:absolute;left:655px;top:${338+r*86}px;font:700 22px Inter;color:#E39AA6">${r+1}</div>`;}
+ const notes=[['2 minutes on one question','You get about 45 seconds.'],['Skipping GK and Accounting','That is 30 of 120 marks.'],['Guessing everything','4 wrong answers cancel 1 right.'],['No full 90-minute mock','Speed needs real timing.'],['Not checking your slot','Admit card: 3 Dec, 11 PM.']];
  s.innerHTML=`<div style="position:absolute;inset:0;background:#d9d4cb"></div>
  <div style="position:absolute;left:40px;top:40px;width:1000px;height:1270px;background:#FFFDF8;transform:rotate(1deg);box-shadow:0 20px 40px rgba(0,0,0,.2)">
-  <div style="position:absolute;left:0;right:0;top:0;height:200px;border-bottom:3px solid #E39AA6;padding:36px 50px">
-   <div style="font:800 24px Inter;color:#D46A7E;letter-spacing:.12em">ANSWER SHEET · CHRIST BBA ENTRANCE TEST PRACTICE</div>
-   <div style="margin-top:16px;font:800 56px/1.05 Fraunces;color:#1d1b19">5 mistakes that cost marks</div></div>
+  <div style="position:absolute;left:0;right:0;top:0;height:220px;border-bottom:3px solid #EDB9C2;padding:44px 56px">
+   <div style="font:800 24px Inter;color:#D46A7E;letter-spacing:.12em">CHRIST BBA ENTRANCE TEST · 5 DEC</div>
+   <div style="margin-top:18px;font:800 64px/1.05 Fraunces;color:#1d1b19">5 mistakes that cost marks</div></div>
   ${g}
-  <div style="position:absolute;left:40px;top:250px;width:430px">${notes.map((n,i)=>`<div style="margin-bottom:22px;transform:rotate(${i%2?1:-1.5}deg)"><div style="font:800 31px/1.12 Hand;color:#C8312B"><span style="display:inline-block;width:48px;height:48px;border:4px solid #C8312B;border-radius:50%;text-align:center;line-height:40px;margin-right:10px;font-size:28px">${i+1}</span>${n[0]}</div><div style="font:600 25px/1.25 Hand;color:#1F3A8A;margin:4px 0 0 62px">${n[1]}</div></div>`).join('')}</div>
-  <div style="position:absolute;left:50px;right:50px;bottom:40px;display:flex;justify-content:space-between;align-items:center"><span style="font:700 26px Inter;color:#6b665f">Test: 5 Dec · +1 / −0.25</span><span style="font:800 28px Inter;background:#1d1b19;color:#FFE27A;padding:12px 24px;border-radius:999px">Free CHRIST mock: ipmcareer.com</span></div>
+  <div style="position:absolute;left:56px;top:300px;width:580px">${notes.map((n,i)=>`<div style="margin-bottom:44px;display:flex;gap:20px;transform:rotate(${i%2?0.8:-1}deg)"><div style="flex:0 0 58px;height:58px;border:4px solid #C8312B;border-radius:50%;text-align:center;font:800 32px/50px Hand;color:#C8312B">${i+1}</div><div><div style="font:800 40px/1.1 Hand;color:#C8312B">${n[0]}</div><div style="font:600 31px/1.25 Hand;color:#1F3A8A;margin-top:6px">${n[1]}</div></div></div>`).join('')}</div>
+  <div style="position:absolute;left:56px;right:56px;bottom:48px;display:flex;justify-content:flex-end"><span style="font:800 30px Inter;background:#1d1b19;color:#FFE27A;padding:14px 28px;border-radius:999px">Free CHRIST mock: ipmcareer.com</span></div>
  </div>`;
 }
 if(v==='cards'){
@@ -61,5 +61,11 @@ if(v==='lock'){
   ${N('IPM Careers',['🎯','#F5C451'],'After the test, don\'t stop','Next: Skill Assessment, Micro Presentation and PI, 11 to 13 Dec. Start prep tonight.','5m ago')}
  </div>
  <div style="position:absolute;left:0;right:0;bottom:60px;text-align:center;font:800 54px Inter;color:#fff;text-shadow:0 4px 18px rgba(0,0,0,.5)">All the best, CHRIST aspirants 💜</div>`;
+}
+// ?sq=1: native 1080x1080 for YouTube. The background layer stays full size; the content is scaled to fit.
+if(new URLSearchParams(location.search).get('sq')){
+  document.documentElement.style.height=document.body.style.height='1080px';
+  const bg=s.firstElementChild; document.body.insertBefore(bg,s); bg.style.position='absolute';
+  s.style.bottom='auto'; s.style.height='1350px'; s.style.transformOrigin='50% 0'; s.style.transform='scale(.8)';
 }
 </script></body></html>

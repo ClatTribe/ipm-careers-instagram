@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-01",
+ "content": {
+  "type": "image",
+  "image": "media/posts/2026-12-01-iimb-kit.png",
+  "yt_image": "media/posts/2026-12-01-iimb-kit-yt.png",
+  "made": "templates/cards/week-samples.html?v=kit (approved 28 Nov)"
+ },
+ "caption": "Free for every IIM B UGAT aspirant: the Interview Starter Kit 📘\n\nWhat's inside:\n① What IIM Bangalore's own FAQ says the interview checks\n② 25 questions to prepare\n③ How to answer \"Tell me about yourself\" in 60 seconds\n④ A mock interview checklist\n\nResults are expected on 15 Dec and interviews in January (tentative, as per IIMB). Start before the shortlist, not after.\n\nComment \"KIT\" and we'll DM it to you, free 👇\n\n#IIMBUGAT #IIMBangalore #IPMCareers #InterviewPrep #IIMB",
+ "claims": [
+  {
+   "text": "results 15 Dec, interviews January (tentative)",
+   "source": "ug.iimb.ac.in UG-Admissions-FAQ_2026.pdf, checked 24 Nov 2026"
+  },
+  {
+   "text": "kit contents",
+   "source": "IPM Careers Interview Starter Kit PDF (to be made and approved before 1 Dec)"
+  }
+ ]
+}

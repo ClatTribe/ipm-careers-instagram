@@ -13,6 +13,8 @@ const files = readdirSync(dir).filter((f) => /^slide-\d+\.png$/.test(f)).sort((a
 const post = JSON.parse(readFileSync(file, "utf8"));
 const links = await shareLinks(files, name);
 // YouTube community posts are square: padded copies so nothing gets cut
-const sq = execFileSync("python3", ["tools/yt-square.py", `out/yt/${name}`, ...files], { encoding: "utf8" }).trim().split("\n");
+// a post can bring its own native 1:1 version (content.yt_image); otherwise pad the 4:5 slides
+const sq = post.content?.yt_image ? [post.content.yt_image]
+  : execFileSync("python3", ["tools/yt-square.py", `out/yt/${name}`, ...files], { encoding: "utf8" }).trim().split("\n");
 const ytLinks = await shareLinks(sq, `${name}-yt`);
 console.log(JSON.stringify({ subject: `IPM Careers daily post: ${post.date || name}`, caption: post.caption, links, ytLinks }, null, 1));

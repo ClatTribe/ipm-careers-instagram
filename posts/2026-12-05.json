@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-05",
+ "post_time": "8:00 AM",
+ "content": {
+  "type": "image",
+  "image": "out/share/wk-lock.png",
+  "yt_image": "out/share/wk-lock-yt.png",
+  "made": "templates/cards/week-samples.html?v=lock (approved 28 Nov; blurred CHRIST campus photo, kept in out/)"
+ },
+ "caption": "All the best, CHRIST aspirants 💜\n\nCarry your e-admit card, reach early, and skip what you cannot crack in time. Every wrong answer costs 0.25.\n\nAfter the test, don't stop: Skill Assessment, Micro Presentation and Personal Interview run from 11 to 13 Dec (date and venue as per your e-admit card). Start preparing tonight.\n\nSend this to a friend writing CHRIST today 📌\n\n#ChristUniversity #BBA2027 #ChristEntranceTest #IPMCareers",
+ "claims": [
+  {
+   "text": "test 5 Dec; SA, MP, PI 11 to 13 Dec; -0.25",
+   "source": "christuniversity.in selection process dates 2027 and CHRIST test pattern PDF"
+  }
+ ]
+}
