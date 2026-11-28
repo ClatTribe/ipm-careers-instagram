@@ -28,4 +28,4 @@ Everything lives in this repo now (the old ipm-short folders were lost on a mach
 4. Render: `node tools/make-reel.mjs <date>` -> `media/reels/<date>.mp4` (add `--mux` to redo only the audio).
 5. Write `reels/<date>.json` (caption, answer for the pinned comment, claims with sources, youtube title/description/tags), then
    `node tools/check.mjs reels/<date>.json` and `bash tools/day.sh reel <date> --no-upload`.
-6. Commit and push. The reel routine (Mon/Wed/Fri/Sat 6:21 PM) uploads it to YouTube for 6:30 PM; Instagram is posted by hand from the 7:07 AM email.
+6. Commit and push. The reel routine (Mon/Wed/Fri 6:21 PM) uploads it to YouTube for 6:30 PM; Instagram is posted by hand from the 7:07 AM email.

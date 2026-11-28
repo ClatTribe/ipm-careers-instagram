@@ -2,7 +2,7 @@
 # Everything for one day on Instagram, in order:
 #   bash tools/day.sh post  2026-11-02 [--no-upload]   feed post at 7:30 PM IST, then its "New post" Story right after
 #   bash tools/day.sh story 2026-11-02 [--no-upload]   morning Stories: countdown 8:00 AM (until 14 Nov), then the answer Story if planned
-#   bash tools/day.sh reel  2026-11-02 [--no-upload]   Reel at 6:30 PM IST on Instagram and YouTube Shorts (Mon, Wed, Fri, Sat; video already in media/reels/)
+#   bash tools/day.sh reel  2026-11-02 [--no-upload]   Reel at 6:30 PM IST on Instagram and YouTube Shorts (Mon, Wed, Fri; video already in media/reels/)
 # Exit codes: 0 done, 3 nothing planned today, 1 failure (read the log).
 set -uo pipefail
 export NODE_USE_ENV_PROXY=1 NODE_NO_WARNINGS=1
