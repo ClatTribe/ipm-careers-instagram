@@ -1,0 +1,5 @@
+{"hook": "60 seconds.<br><span>No calculator.</span>", "src": "LOGICAL REASONING",
+ "q": "4 friends, 3 clues. <b>P</b> is older than <b>Q</b>. <b>R</b> is younger than <b>S</b>. <b>Q</b> is older than <b>S</b>. Who is the <b>youngest</b>?",
+ "opts": ["P", "Q", "R", "S"],
+ "rough": ["rough work:", "P > Q  (clue 1)", "Q > S  (clue 3)", "S > R  (clue 2)", "so the order is … ?"],
+ "voice": {"file": "media/reels/voice/2026-11-30.mp3", "a": 0.0, "z": 9.65}}

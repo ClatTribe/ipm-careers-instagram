@@ -1,0 +1,27 @@
+{
+ "date": "2026-11-30",
+ "id": "lr-order-youngest",
+ "video": "media/reels/2026-11-30.mp4",
+ "format": "Exam-desk POV question reel (approved 27 Nov): voice reads the question (ElevenLabs Monika Sogam), rough work writes itself, answer pinned in comments; tools/make-desk.mjs",
+ "caption": "60 seconds. No calculator. ⏱\n\n4 friends, 3 clues 🧩\n1. P is older than Q.\n2. R is younger than S.\n3. Q is older than S.\nWho is the youngest?\n\n(a) P  (b) Q  (c) R  (d) S\n\nComment your answer 👇 Answer is pinned.\n\n#LogicalReasoning #IPMAT #IPMAT2027 #IPMCareers",
+ "answer": "(c) R. Oldest to youngest: P, Q, S, R.",
+ "claims": [
+  {
+   "text": "one answer",
+   "source": "original, checked by computer over all 24 orders: exactly one order fits"
+  }
+ ],
+ "youtube": {
+  "title": "4 friends, 3 clues: who is the youngest? 60 sec #ipmat #shorts",
+  "description": "P is older than Q. R is younger than S. Q is older than S. Who is the youngest? (a) P (b) Q (c) R (d) S. Comment your answer, it is pinned.\n\n#LogicalReasoning #IPMAT #IPMAT2027 #IPMCareers",
+  "tags": [
+   "IPMAT",
+   "IPMAT 2027",
+   "logical reasoning",
+   "LR puzzle",
+   "ordering puzzle",
+   "reasoning tricks",
+   "IPM Careers"
+  ]
+ }
+}
