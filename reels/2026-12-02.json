@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-02",
+ "id": "quant-x-plus-1-over-x",
+ "video": "media/reels/2026-12-02.mp4",
+ "format": "Exam-desk POV question reel (approved 27 Nov): voice reads the question (ElevenLabs Monika Sogam), rough work writes itself, answer pinned in comments; tools/make-desk.mjs",
+ "caption": "60 seconds. No calculator. ⏱\n\nIf x + 1/x = 3, what is x² + 1/x²?\n\n(a) 5  (b) 7  (c) 9  (d) 11\n\nHint: you never need the value of x.\n\nComment your answer 👇 Answer is pinned.\n\n#IPMATQuant #IPMAT #IPMAT2027 #IPMCareers",
+ "answer": "(b) 7. Square both sides: x² + 2 + 1/x² = 9, so x² + 1/x² = 9 − 2 = 7.",
+ "claims": [
+  {
+   "text": "answer 7",
+   "source": "algebra: (x + 1/x)² = x² + 2 + 1/x²; 3² − 2 = 7; also checked numerically with x = (3 + √5)/2"
+  }
+ ],
+ "youtube": {
+  "title": "x + 1/x = 3. Find x² + 1/x² in 10 seconds #ipmat #shorts",
+  "description": "If x + 1/x = 3, what is x² + 1/x²? (a) 5 (b) 7 (c) 9 (d) 11. Comment your answer, it is pinned.\n\n#IPMATQuant #IPMAT #IPMAT2027 #IPMCareers",
+  "tags": ["IPMAT", "IPMAT 2027", "IPMAT quant", "algebra tricks", "x + 1/x", "quant shortcuts", "IPM Careers"]
+ }
+}

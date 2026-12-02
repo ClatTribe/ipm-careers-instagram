@@ -1,0 +1,5 @@
+{"hook": "60 seconds.<br><span>No calculator.</span>", "src": "QUANT · ALGEBRA",
+ "q": "If <b>x + 1/x = 3</b>, what is the value of <b>x² + 1/x²</b>?",
+ "opts": ["5", "7", "9", "11"],
+ "rough": ["rough work:", "don't solve for x", "square both sides:", "(x + 1/x)² = 3² = 9", "x² + 2 + 1/x² = 9 …"],
+ "voice": {"file": "media/reels/voice/2026-12-02.mp3", "a": 0.0, "z": 6.08}}
