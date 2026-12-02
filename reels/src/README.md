@@ -29,3 +29,9 @@ Everything lives in this repo now (the old ipm-short folders were lost on a mach
 5. Write `reels/<date>.json` (caption, answer for the pinned comment, claims with sources, youtube title/description/tags), then
    `node tools/check.mjs reels/<date>.json` and `bash tools/day.sh reel <date> --no-upload`.
 6. Commit and push. The reel routine (Mon/Wed/Fri 6:21 PM) uploads it to YouTube for 6:30 PM; Instagram is posted by hand from the 7:07 AM email.
+
+## YouTube titles (owner feedback, 2 Dec)
+Never a flat data label ("X batch 2025-30: 46 students"). Every title speaks to the viewer's own worry or curiosity,
+stays 100% true to the source, and fits in one glance. Pattern: "<the viewer's doubt>? <the surprising true fact>".
+Example: "Not from Science? Half of IIM Shillong's IPM batch isn't either #ipmat #shorts".
+Write 3 options, pick the strongest yourself, and use it on the first upload (titles cannot be edited through the API).
