@@ -1,0 +1,75 @@
+{
+ "_note": "YouTube community posts (Quiz / Poll) for the morning email. The owner posts them by hand in YouTube (Create > Post). Reel days also get a Quiz built from reels/<date>.json. Plan agreed 2 Dec 2026.",
+ "2026-12-02": [
+  {
+   "time": "8:00 PM",
+   "type": "QUIZ",
+   "q": "If x + 1/x = 3, what is x² + 1/x²?",
+   "options": [
+    "5",
+    "7",
+    "9",
+    "11"
+   ],
+   "correct": "7",
+   "explain": "Square both sides: x² + 2 + 1/x² = 9, so x² + 1/x² = 7. Watch today's Short for the trick."
+  }
+ ],
+ "2026-12-03": [
+  {
+   "time": "1:00 PM",
+   "type": "QUIZ",
+   "q": "IIM Shillong's IPM Class of 2025-30 has 46 students. How many studied Commerce in Class 12?",
+   "options": [
+    "6",
+    "12",
+    "19",
+    "31"
+   ],
+   "correct": "19",
+   "explain": "41.3% of 46 = 19 students (IIM Shillong IPM batch profile). Half the class is not from Science."
+  }
+ ],
+ "2026-12-04": [
+  {
+   "time": "8:00 PM",
+   "type": "QUIZ",
+   "q": "Goods bought on credit from Ram. Which account is credited?",
+   "options": [
+    "Cash",
+    "Purchases",
+    "Ram",
+    "Capital"
+   ],
+   "correct": "Ram",
+   "explain": "On credit means we owe Ram, so Ram (the creditor) is credited and Purchases is debited."
+  }
+ ],
+ "2026-12-05": [
+  {
+   "time": "7:00 PM",
+   "type": "POLL",
+   "q": "CHRIST BBA test done today. How was the paper?",
+   "options": [
+    "Easy",
+    "Moderate",
+    "Tough",
+    "Very tough"
+   ]
+  }
+ ],
+ "2026-12-06": [
+  {
+   "time": "1:00 PM",
+   "type": "POLL",
+   "q": "Which one are you aiming for?",
+   "options": [
+    "IIM Bangalore (UGAT)",
+    "IPMAT Indore",
+    "IPMAT Rohtak",
+    "CHRIST BBA",
+    "JIPMAT"
+   ]
+  }
+ ]
+}
