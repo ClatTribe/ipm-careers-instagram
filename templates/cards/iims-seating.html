@@ -1,0 +1,80 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- IIM Shillong IPM Class of 2025-30 batch profile as a teacher's seating plan: 1 desk = 1 student, coloured by stream.
+     Source: iimshillong.ac.in/ipm/batchprofile (IPM Class of 2025-30 summer internship brochure). ?sq=1 for a native 1080x1080. -->
+<style>
+@font-face { font-family: Inter; src: url(../../public/fonts/inter.woff2); font-weight: 100 900; }
+@font-face { font-family: Hand; src: url(../../public/fonts/shantell-sans.woff2); font-weight: 300 800; }
+@font-face { font-family: Fraunces; src: url(../../public/fonts/fraunces.woff2); font-weight: 100 900; }
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden;font-family:Inter,"Noto Color Emoji",sans-serif}
+:root{--sci:#1F6B45;--com:#E0A21E;--hum:#893783;--ink:#22201C;--pen:#C8312B}
+.bg{position:absolute;inset:0;background:#3E4A3F;background-image:radial-gradient(rgba(255,255,255,.05) 1px,transparent 1px);background-size:7px 7px}
+#s{position:absolute;inset:0}
+.sheet{position:absolute;left:58px;top:48px;width:964px;height:1254px;background:#FFFDF6;box-shadow:0 24px 50px rgba(0,0,0,.4);transform:rotate(-.6deg);padding:52px 60px 0}
+.clip{position:absolute;left:50%;top:-34px;width:240px;height:70px;margin-left:-120px;background:linear-gradient(#cfd3d6,#8d9398);border-radius:14px 14px 8px 8px;box-shadow:0 6px 12px rgba(0,0,0,.3)}
+.top{display:flex;justify-content:space-between;align-items:center;font:700 20px Inter;letter-spacing:.14em;color:#8a8279;text-transform:uppercase}
+h1{font:700 70px/1.02 Fraunces;color:var(--ink);letter-spacing:-1.5px;margin-top:22px}
+h1 em{font-style:normal;color:var(--sci)}
+.sub{font:500 28px Inter;color:#5d5750;margin-top:14px}
+.room{position:relative;margin-top:34px;border:3px solid #d8d1c4;border-radius:12px;padding:20px 34px 26px;background:repeating-linear-gradient(0deg,transparent 0 39px,#f1ece2 39px 40px)}
+.board{height:40px;background:#2F3B33;border-radius:6px;color:#e9efe9;font:700 18px Inter;letter-spacing:.3em;display:flex;align-items:center;justify-content:center;margin:0 160px 26px}
+.desks{display:grid;grid-template-columns:repeat(8,1fr);gap:26px 22px;justify-items:center}
+.d{width:70px;height:50px;border-radius:7px;position:relative}
+.d:after{content:"";position:absolute;left:20px;right:20px;bottom:-11px;height:8px;border-radius:0 0 8px 8px;background:inherit;opacity:.45}
+.d.s{background:var(--sci)}.d.c{background:var(--com)}.d.h{background:var(--hum)}
+.last{grid-column:2 / span 6;display:flex;justify-content:space-between;width:100%;padding:0 4px}
+.leg{display:flex;gap:30px;margin-top:22px;font:600 25px Inter;color:#3c3832}
+.leg span{display:flex;align-items:center;gap:10px}
+.leg i{width:26px;height:18px;border-radius:4px;display:block}
+.leg b{font-weight:800}
+.note{position:absolute;font:600 32px/1.1 Hand;color:var(--pen);white-space:nowrap}
+.arrow{position:absolute}
+.facts{display:flex;gap:0;margin-top:40px;border-top:2px dashed #d8d1c4;padding-top:26px}
+.f{flex:1;padding-right:20px}
+.f+.f{border-left:2px solid #eee6d8;padding-left:26px}
+.f .k{font:800 46px Inter;color:var(--ink);letter-spacing:-1px}
+.f .v{font:500 22px/1.3 Inter;color:#6b645b;margin-top:4px}
+.foot{position:absolute;left:60px;right:60px;bottom:34px;display:flex;justify-content:space-between;align-items:flex-end}
+.src{font:500 18px/1.35 Inter;color:#9a9288;max-width:560px}
+.foot img{height:54px}
+/* square */
+body.sq{height:1080px}
+body.sq .sheet{top:26px;height:1350px;transform:scale(.8) rotate(-.6deg);transform-origin:50% 0}
+</style></head><body><div class="bg"></div><div id="s">
+<div class="sheet">
+  <div class="clip"></div>
+  <div class="top"><span>Seating plan</span><span>IPM · Class of 2025-30</span></div>
+  <h1>IIM Shillong's IPM class,<br><em>seat by seat</em></h1>
+  <div class="sub">46 students. 1 desk = 1 student, coloured by Class 12 stream.</div>
+  <div class="room">
+    <div class="board">BOARD</div>
+    <div class="desks" id="desks"></div>
+  </div>
+  <div class="leg">
+    <span><i style="background:var(--sci)"></i>Science <b>50%</b></span>
+    <span><i style="background:var(--com)"></i>Commerce <b>41.3%</b></span>
+    <span><i style="background:var(--hum)"></i>Humanities <b>8.7%</b></span>
+  </div>
+  <div class="facts">
+    <div class="f"><div class="k">32 + 14</div><div class="v">boys and girls</div></div>
+    <div class="f"><div class="k">18</div><div class="v">states in one class</div></div>
+    <div class="f"><div class="k">65+</div><div class="v">internships in the<br>first year</div></div>
+  </div>
+  <div class="foot">
+    <div class="src">Source: IIM Shillong, IPM batch profile, iimshillong.ac.in/ipm/batchprofile. Desk order is for illustration.</div>
+    <img src="../../public/brand/logo-full.png">
+  </div>
+  <div class="note" style="left:540px;top:174px;transform:rotate(-5deg);font-size:31px">↙ half the class<br>&nbsp;&nbsp;&nbsp;is not Science ✓</div>
+</div>
+</div>
+<script>
+const sq = new URLSearchParams(location.search).get("sq") === "1";
+if (sq) document.body.classList.add("sq");
+// 23 Science, 19 Commerce, 4 Humanities = 46 (50%, 41.3%, 8.7% of 46)
+const kinds = [...Array(23).fill("s"), ...Array(19).fill("c"), ...Array(4).fill("h")];
+const g = document.getElementById("desks");
+kinds.slice(0, 40).forEach(k => { const d = document.createElement("div"); d.className = "d " + k; g.appendChild(d); });
+const last = document.createElement("div"); last.className = "last";
+kinds.slice(40).forEach(k => { const d = document.createElement("div"); d.className = "d " + k; last.appendChild(d); });
+g.appendChild(last);
+</script></body></html>
