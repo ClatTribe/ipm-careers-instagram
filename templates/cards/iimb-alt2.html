@@ -1,0 +1,95 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- 3 Dec UGAT scorecards, indirect WhatsApp posts: ?v=ice (iceberg: what you see vs what you forget) | twins (same UGAT score, different Class 10: who is closer?). &sq=1 for 1080x1080. -->
+<style>
+@font-face { font-family: Inter; src: url(../../public/fonts/inter.woff2); font-weight: 100 900; }
+@font-face { font-family: Fraunces; src: url(../../public/fonts/fraunces.woff2); font-weight: 100 900; }
+@font-face { font-family: Hand; src: url(../../public/fonts/shantell-sans.woff2); font-weight: 300 800; }
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--pur:#833589;--gold:#F3AC00;--ink:#14202E;--wa:#1F7A55}
+html,body{width:1080px;height:1350px;overflow:hidden;font-family:Inter,"Noto Color Emoji",sans-serif}
+.v{display:none;position:absolute;inset:0}
+body.ice #ice, body.twins #twins{display:block}
+.wa{position:absolute;left:60px;right:60px;bottom:56px;display:flex;align-items:center;gap:20px;border-radius:22px;padding:18px 24px}
+.wa .ic{width:62px;height:62px;border-radius:50%;background:var(--wa);color:#fff;font-size:30px;display:flex;align-items:center;justify-content:center;flex:none}
+.wa .x{font:600 24px/1.35 Inter}
+.wa .x b{font-weight:900}
+.logo{position:absolute;height:52px}
+/* ---------- iceberg ---------- */
+#ice{background:linear-gradient(180deg,#DDF0FA 0,#CDE8F6 430px,#1C5B86 431px,#0E2F4C 100%)}
+#ice h1{position:absolute;left:64px;right:64px;top:64px;font:800 72px/1.0 Fraunces;color:var(--ink);letter-spacing:-1.5px}
+#ice h1 em{font-style:normal;color:var(--pur)}
+#ice .wl{position:absolute;left:0;right:0;top:430px;height:4px;background:rgba(255,255,255,.7)}
+#ice svg{position:absolute;left:0;top:0}
+.lab{position:absolute;font-family:Inter}
+.lab .p{font:900 64px Inter;letter-spacing:-2px}
+.lab .t{font:700 27px/1.25 Inter}
+.lab .t span{display:block;font:500 21px Inter;opacity:.8}
+#ice .wa{background:#fff}
+#ice .wa .x{color:#1d3b2d}#ice .wa .x b{color:var(--wa)}
+/* ---------- twins ---------- */
+#twins{background:#F6EFE4}
+#twins .k{position:absolute;left:64px;top:70px;font:800 22px Inter;letter-spacing:.18em;color:var(--pur)}
+#twins h1{position:absolute;left:64px;right:64px;top:110px;font:800 70px/1.02 Fraunces;color:#1B1420;letter-spacing:-1.5px}
+#twins h1 em{font-style:normal;color:var(--pur)}
+.cards{position:absolute;left:56px;right:56px;top:390px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.c{background:#fff;border:5px solid #1B1420;border-radius:30px;padding:28px 28px 26px;box-shadow:0 12px 0 #1B1420}
+.c .who{display:flex;align-items:center;gap:14px}
+.c .av{width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:900 32px Inter;color:#fff}
+.c .nm{font:800 34px Inter;color:#1B1420}
+.c .ln{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px dashed #e5dccd;padding:16px 0}
+.c .ln span{font:600 23px Inter;color:#6b6370}
+.c .ln b{font:900 40px Inter;color:#1B1420}
+.c .ln b.same{color:var(--wa)}
+.c .ln b.diff{color:#C8312B}
+.c .ln:last-child{border-bottom:0}
+.ask{position:absolute;left:56px;right:56px;top:930px;text-align:center}
+.ask .q{font:800 48px/1.1 Fraunces;color:#1B1420}
+.ask .h{display:inline-block;margin-top:16px;font:600 30px Hand;color:#C8312B}
+#twins .wa{background:#EAF6EF;border:3px solid var(--wa)}
+#twins .wa .x{color:#1d3b2d}#twins .wa .x b{color:var(--wa)}
+.tiny{position:absolute;left:64px;bottom:20px;font:500 16px Inter;color:#9a8f84}
+body.sq{height:1080px}
+body.sq .v{transform:scale(.8);transform-origin:50% 0;height:1350px}
+body.sq.ice{background:#0E2F4C} body.sq.twins{background:#F6EFE4}
+</style></head><body>
+
+<div class="v" id="ice">
+ <h1>Checked your UGAT score?<br>That's just the <em>tip.</em></h1>
+ <img class="logo" src="../../public/brand/logo-white.png" style="left:64px;top:1078px">
+ <svg width="1080" height="1350" viewBox="0 0 1080 1350">
+  <path d="M470 250 L560 205 L640 300 L700 430 L380 430 L420 330 Z" fill="#fff" stroke="#9cc7e0" stroke-width="5"/>
+  <path d="M380 430 L700 430 L820 560 L860 760 L780 980 L560 1060 L330 990 L230 780 L260 560 Z" fill="#BFE3F5" opacity=".92"/>
+  <path d="M380 430 L700 430 L760 520 L330 520 Z" fill="#E6F5FC" opacity=".6"/>
+ </svg>
+ <div class="wl"></div>
+ <div class="lab" style="left:740px;top:250px;color:#14202E"><div class="p">70%</div><div class="t">UGAT score<span>what everyone checks</span></div></div>
+ <div class="lab" style="left:360px;top:560px;color:#0E2F4C;text-align:center;width:360px"><div class="p">15%</div><div class="t">Class 10 board marks<span>overall, standardised</span></div></div>
+ <div class="lab" style="left:360px;top:740px;color:#0E2F4C;text-align:center;width:360px"><div class="p">10%</div><div class="t">Class 10 Maths<span>standardised</span></div></div>
+ <div class="lab" style="left:360px;top:905px;color:#0E2F4C;text-align:center;width:360px"><div class="p" style="font-size:48px">5%</div><div class="t" style="font-size:23px">Gender diversity</div></div>
+ <div class="lab" style="left:60px;top:470px;color:#fff;width:250px"><div class="t" style="font:600 28px/1.2 Hand">what most students forget ↘</div></div>
+ <div class="wa"><div class="ic">💬</div><div class="x">How does your Class 10 change your chances? WhatsApp your UGAT score + Class 10 marks to <b>+91 82994 70392</b>. Our mentors will help you read it.</div></div>
+ <div class="tiny" style="color:#9fbdd3">Source: IIM Bangalore UG admission criteria (pre-interview shortlist weights)</div>
+</div>
+
+<div class="v" id="twins">
+ <div class="k">IIM B UGAT · QUICK QUESTION</div>
+ <h1>Same UGAT score.<br>Who is <em>closer</em> to the interview call?</h1>
+ <img class="logo" src="../../public/brand/logo-full.png" style="right:64px;top:62px">
+ <div class="cards">
+  <div class="c"><div class="who"><div class="av" style="background:var(--pur)">A</div><div class="nm">Student A</div></div>
+   <div class="ln"><span>UGAT score</span><b class="same">Same</b></div>
+   <div class="ln"><span>Class 10 overall</span><b class="diff">94%</b></div>
+   <div class="ln"><span>Class 10 Maths</span><b class="diff">98</b></div>
+   <div class="ln"><span>Class 12</span><b>82%</b></div></div>
+  <div class="c"><div class="who"><div class="av" style="background:#E07A1F">B</div><div class="nm">Student B</div></div>
+   <div class="ln"><span>UGAT score</span><b class="same">Same</b></div>
+   <div class="ln"><span>Class 10 overall</span><b class="diff">81%</b></div>
+   <div class="ln"><span>Class 10 Maths</span><b class="diff">76</b></div>
+   <div class="ln"><span>Class 12</span><b>96%</b></div></div>
+ </div>
+ <div class="ask"><div class="q">Comment A or B 👇</div><div class="h">hint: Class 12 isn't in the shortlist formula 😉</div></div>
+ <div class="wa"><div class="ic">💬</div><div class="x">Want to know where <i>you</i> stand? WhatsApp your UGAT score + Class 10 marks to <b>+91 82994 70392</b>. Our mentors will help you read it.</div></div>
+ <div class="tiny">Example students, not real people. Source: IIM Bangalore UG admission criteria (pre-interview stage).</div>
+</div>
+<script>const q=new URLSearchParams(location.search);document.body.classList.add(q.get("v")||"ice");if(q.get("sq")==="1")document.body.classList.add("sq");</script>
+</body></html>
