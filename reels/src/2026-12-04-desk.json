@@ -1,0 +1,5 @@
+{"hook": "60 seconds.<br><span>No calculator.</span>", "src": "CHRIST BBA · ACCOUNTANCY",
+ "q": "Goods bought <b>on credit from Ram</b>. Which account is <b>credited</b>?",
+ "opts": ["Cash", "Purchases", "Ram", "Capital"],
+ "rough": ["rough work:", "goods come in: Purchases (Dr)", "cash paid? no", "who gave the goods?", "so the credit goes to … ?"],
+ "voice": {"file": "media/reels/voice/2026-12-04.mp3", "a": 0.0, "z": 4.05}}

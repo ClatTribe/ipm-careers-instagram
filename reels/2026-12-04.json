@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-04",
+ "id": "christ-acc-credit-ram",
+ "video": "media/reels/2026-12-04.mp4",
+ "format": "Exam-desk POV question reel (approved 27 Nov): voice reads the question (ElevenLabs Monika Sogam), rough work writes itself, answer pinned in comments; tools/make-desk.mjs",
+ "caption": "60 seconds. No calculator. ⏱\n\nGoods bought on credit from Ram. Which account is credited?\n\n(a) Cash  (b) Purchases  (c) Ram  (d) Capital\n\nCHRIST BBA test is tomorrow. One last accountancy warm-up 💪\n\nComment your answer 👇 Answer is pinned.\n\n#ChristUniversity #BBA2027 #Accountancy #IPMCareers",
+ "answer": "(c) Ram. Goods come in, so Purchases is debited. Nothing was paid, so we owe Ram: Ram (the creditor) is credited. Entry: Purchases A/c Dr, To Ram A/c.",
+ "claims": [
+  {"text": "answer Ram", "source": "basic double entry: credit purchase is recorded as Purchases A/c Dr, To Creditor (Ram) A/c"}
+ ],
+ "youtube": {
+  "title": "Bought on credit from Ram: which account gets credited? #christuniversity #shorts",
+  "description": "Goods bought on credit from Ram. Which account is credited? (a) Cash (b) Purchases (c) Ram (d) Capital. Answer is pinned.\n\n#ChristUniversity #BBA2027 #Accountancy #IPMCareers",
+  "tags": ["CHRIST University", "CHRIST BBA", "accountancy", "journal entry", "credit purchase", "IPM Careers"]
+ }
+}
