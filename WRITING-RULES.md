@@ -16,3 +16,7 @@
 - When the owner asks for **new designs** or "2-3 designs", every option must be a genuinely new layout and look.
   Never offer an updated version of an earlier post (e.g. the previous feedback sheet) as one of the options,
   and don't reuse the same paper/hand-note style across all options. Update an old design only when asked to.
+- **Never upload or publish anything (YouTube, thumbnails, posts) before the owner has seen it and said yes**,
+  even under time pressure. Show ONE thumbnail sample first, then wait.
+- Never put a small sample size ("7 students") in a thumbnail or title: it makes IPM Careers look small.
+  Say "students told us" instead. Thumbnails use a front-facing, well-lit frame of the presenter (eyes to camera).
