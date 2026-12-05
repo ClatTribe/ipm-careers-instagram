@@ -20,3 +20,10 @@
   even under time pressure. Show ONE thumbnail sample first, then wait.
 - Never put a small sample size ("7 students") in a thumbnail or title: it makes IPM Careers look small.
   Say "students told us" instead. Thumbnails use a front-facing, well-lit frame of the presenter (eyes to camera).
+
+## Long-video editing (owner feedback, 5 Dec)
+- Voice: use the same plain voice chain as the approved Shorts (original audio, highpass, light denoise, EQ, de-esser, compressor, loudnorm). AI echo/de-reverb models made the voice sound "double"; do not use them.
+- Cuts: never chop a word. Leave breathing room around every cut and use a short dissolve where there is a pause. Re-transcribe the final cut and remove any repeated word or restart before showing.
+- Brightness: only a light lift on the face. Do not over-brighten.
+- Long videos need text cards for each point, plus effects (sound effects, zooms, soft music).
+- Thumbnails: clean light side, big bold lowercase words, a yellow highlighter, a red hand-drawn underline, one emoji, lots of empty space. Write names in full ("CHRIST University", not "CHRIST Uni").
