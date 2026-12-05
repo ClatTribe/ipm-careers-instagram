@@ -1,10 +1,25 @@
 {
  "date": "2026-12-05",
  "post_time": "after 10:30 PM (8 PM slot ends)",
- "content": {"type": "image", "image": "out/share/christ-feedback.png", "made": "templates/cards/christ-feedback.html"},
- "caption": "We asked students who wrote the CHRIST Entrance Test today how it went 👇\n\nAll 5 said moderate. Nobody called it easy.\n\nGK was the toughest for 3 of them. LR had more decision making and statement and conclusion than the mocks, and no arrangements. Venn diagrams and accounting questions also came up.\n\nAttempts ranged from 72 to 112 out of 120. Every wrong answer costs 0.25, so a lower attempt with good accuracy can still score well. Don't compare tonight.\n\nNext round: Skill Assessment, Micro Presentation and Personal Interview, 11 to 13 Dec, at the venue on your e-admit card. Start practising a 2 minute talk tonight.\n\nWrote CHRIST today? Comment Easy, Moderate or Tough 👇\n\n#ChristUniversity #ChristEntranceTest #BBA2027 #IPMCareers",
+ "content": {
+  "type": "image",
+  "image": "out/share/christ-feedback-C.png",
+  "options": [
+   "out/share/christ-feedback-A.png",
+   "out/share/christ-feedback-B.png",
+   "out/share/christ-feedback-C.png"
+  ],
+  "made": "templates/cards/christ-feedback.html, christ-feedback-b.html, christ-feedback-c.html (C uses a CHRIST campus building photo kept local)"
+ },
+ "caption": "We asked 7 students who wrote the CHRIST Entrance Test today how it went 👇\n\nAll 7 said moderate. Nobody called it easy.\n\nGK was the toughest for 3 of them, English for 2 and Quant for 2. Students also saw decision making and statement and conclusion in LR, Venn diagrams, accounting and RC. No arrangements.\n\nAttempts ranged from 72 to 116 out of 120, and 4 of 7 said time was enough. Every wrong answer costs 0.25, so a lower attempt with good accuracy can still score well. Don't compare tonight.\n\nNext round: Skill Assessment, Micro Presentation and Personal Interview, 11 to 13 Dec, at the venue on your e-admit card. Start practising a 2 minute talk tonight.\n\nWrote CHRIST today? Comment Easy, Moderate or Tough 👇\n\n#ChristUniversity #ChristEntranceTest #BBA2027 #IPMCareers",
  "claims": [
-  {"text": "5 students: levels, toughest sections, attempts 72/81/92/110/112, time Yes 3 No 2, topics", "source": "WhatsApp feedback form replies shared by the owner on 5 Dec (3 + 2 replies)"},
-  {"text": "minus 0.25 per wrong answer; SA, MP, PI 11 to 13 Dec at venue on e-admit card", "source": "CHRIST test pattern PDF and data/christ-dates.txt"}
+  {
+   "text": "7 students: levels, toughest (GK 3, English 2, Quant 2), attempts 72/81/92/105/110/112/116, time Yes 4 No 3, topics LR/Venn/accounting/RC",
+   "source": "WhatsApp feedback form replies shared by the owner on 5 Dec (3 + 2 + 2 replies)"
+  },
+  {
+   "text": "minus 0.25 per wrong answer; SA, MP, PI 11 to 13 Dec at venue on e-admit card",
+   "source": "CHRIST test pattern PDF and data/christ-dates.txt"
+  }
  ]
 }
