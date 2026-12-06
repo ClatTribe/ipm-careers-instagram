@@ -29,7 +29,10 @@
 - Thumbnails: clean light side, big bold lowercase words, a yellow highlighter, a red hand-drawn underline, one emoji, lots of empty space. Write names in full ("CHRIST University", not "CHRIST Uni").
 
 ## Scripts for Vivek's Shorts and videos (owner feedback, 6 Dec)
-- Language: a natural, balanced Hinglish mix, roughly half Hindi and half English, switching inside sentences the way Vivek talks. Keep exam terms, numbers and key words in English. Never fully Hindi, never fully English.
+- Language (repeated by owner, 6 Dec, firm): Hinglish that LEANS ENGLISH. About 60 to 70% English, 30 to 40% Hindi. Each sentence is built in English; Hindi comes in as connectors and warmth ("toh", "matlab", "yeh", "abhi se", "tension mat lo", "dhyaan rakho"). Exam terms, numbers, dates and key words always in English. Never write whole lines in Hindi.
+  - Too Hindi (wrong): "Ab paper mein kya aaya, yeh students ki recall pe based hai."
+  - Right: "Now, what came in the paper? Yeh breakdown is based on student recall."
+  - Before sending any script, check every line: if a line is mostly Hindi, rewrite it.
 - The first line of the hook must name the topic in plain words (e.g. "IIM Bangalore UG cut off"), so a viewer knows in 2 seconds what the video is about. No vague hooks.
 - Write it the way Vivek talks: short lines, one idea per line, a clear payoff, and one call to action at the end.
 - Expected cutoffs: research official documents and what other coaching sites say (never name them in content), then give our own clearly labelled estimate.
