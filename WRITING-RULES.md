@@ -29,10 +29,12 @@
 - Thumbnails: clean light side, big bold lowercase words, a yellow highlighter, a red hand-drawn underline, one emoji, lots of empty space. Write names in full ("CHRIST University", not "CHRIST Uni").
 
 ## Scripts for Vivek's Shorts and videos (owner feedback, 6 Dec)
-- Language (repeated by owner, 6 Dec, firm): Hinglish that LEANS ENGLISH. About 60 to 70% English, 30 to 40% Hindi. Each sentence is built in English; Hindi comes in as connectors and warmth ("toh", "matlab", "yeh", "abhi se", "tension mat lo", "dhyaan rakho"). Exam terms, numbers, dates and key words always in English. Never write whole lines in Hindi.
-  - Too Hindi (wrong): "Ab paper mein kya aaya, yeh students ki recall pe based hai."
-  - Right: "Now, what came in the paper? Yeh breakdown is based on student recall."
-  - Before sending any script, check every line: if a line is mostly Hindi, rewrite it.
+- Language (owner, 6 Dec, FINAL): proper spoken Hinglish, the way Indian YouTube educators talk. EVERY line mixes both languages: Hindi grammar and glue words ("hai", "tha", "ka", "mein", "toh", "agar", "karo") carrying English nouns, phrases and terms. No line fully in English, no line fully in Hindi. Exam terms, numbers and dates stay in English.
+  - Rejected as too English: "Now, what came in the paper? Yeh breakdown is based on student recall."
+  - Rejected as too Hindi: "Ab paper mein kya aaya, yeh students ki recall pe based hai."
+  - Right: "Ab dekhte hain paper mein kya aaya. This breakdown is based on student recall."
+  - Right: "Negative marking nahi thi, so ideally saare 40 attempt hone chahiye the."
+  - Before sending, read every line: if it is all one language, rewrite it.
 - The first line of the hook must name the topic in plain words (e.g. "IIM Bangalore UG cut off"), so a viewer knows in 2 seconds what the video is about. No vague hooks.
 - Write it the way Vivek talks: short lines, one idea per line, a clear payoff, and one call to action at the end.
 - Expected cutoffs: research official documents and what other coaching sites say (never name them in content), then give our own clearly labelled estimate.
