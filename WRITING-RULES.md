@@ -27,3 +27,10 @@
 - Brightness: only a light lift on the face. Do not over-brighten.
 - Long videos need text cards for each point, plus effects (sound effects, zooms, soft music).
 - Thumbnails: clean light side, big bold lowercase words, a yellow highlighter, a red hand-drawn underline, one emoji, lots of empty space. Write names in full ("CHRIST University", not "CHRIST Uni").
+
+## Scripts for Vivek's Shorts and videos (owner feedback, 6 Dec)
+- Language: mostly English with light Hinglish (a few Hindi words or phrases per line at most). Never write full Hindi sentences.
+- The first line of the hook must name the topic in plain words (e.g. "IIM Bangalore UG cut off"), so a viewer knows in 2 seconds what the video is about. No vague hooks.
+- Write it the way Vivek talks: short lines, one idea per line, a clear payoff, and one call to action at the end.
+- Expected cutoffs: research official documents and what other coaching sites say (never name them in content), then give our own clearly labelled estimate.
+- IIM Bangalore's UG programme is BSc (Hons) Data Science / Economics, not a BBA.
