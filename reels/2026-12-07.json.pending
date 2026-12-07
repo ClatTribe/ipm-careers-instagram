@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-07",
+ "id": "pyq-ipmat-2024-girls-48-50",
+ "video": "media/reels/2026-12-07.mp4",
+ "format": "Exam-desk POV question reel (approved 27 Nov): voice reads the question (ElevenLabs Monika Sogam), rough work writes itself, answer pinned in comments; tools/make-desk.mjs",
+ "caption": "60 seconds. No calculator. ⏱\n\nGirls in a class are less than 50% but more than 48%. What is the smallest possible number of students?\n\n(a) 27  (b) 100  (c) 200  (d) 25\n\nThis one is from IPMAT Indore 2024.\n\nComment your answer 👇 Answer is pinned.\n\n#IPMAT #IPMAT2027 #IPMATQuant #IPMCareers",
+ "answer": "(a) 27. With 13 girls out of 27, girls = 48.1%, which is more than 48% and less than 50%. 25 fails: 12/25 is exactly 48%, not more. Any smaller class is below 48% or at 50%.",
+ "claims": [
+  {"text": "answer 27", "source": "IPM Careers portal PYQ bank, IPMAT Indore 2024, question 446 (verified); rechecked by code over every class size: 27 is the smallest with a whole number of girls strictly between 48% and 50% (13 of 27)"}
+ ],
+ "youtube": {
+  "title": "Girls between 48% and 50%. Smallest class size? IPMAT 2024 #ipmat #shorts",
+  "description": "IPMAT Indore 2024: girls in a class are less than 50% but more than 48%. What is the smallest possible number of students? (a) 27 (b) 100 (c) 200 (d) 25. Answer is pinned.\n\n#IPMAT #IPMAT2027 #IPMATQuant #IPMCareers",
+  "tags": ["IPMAT", "IPMAT 2027", "IPMAT PYQ", "IPMAT Indore 2024", "percentages", "quant", "IPM Careers"]
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "hook": "60 seconds.<br><span>No calculator.</span>",
+ "src": "IPMAT INDORE 2024 · QUANT",
+ "q": "Girls in a class are <b>less than 50%</b> but <b>more than 48%</b>. What is the <b>smallest</b> possible number of students?",
+ "opts": [
+  "27",
+  "100",
+  "200",
+  "25"
+ ],
+ "rough": [
+  "rough work:",
+  "48% < girls/total < 50%",
+  "try 25: 12/25 = 48% exactly ✗",
+  "girls = just under half",
+  "so the smallest class is … ?"
+ ],
+ "voice": {
+  "file": "media/reels/voice/2026-12-07.mp3",
+  "a": 0.0,
+  "z": 0
+ }
+}
