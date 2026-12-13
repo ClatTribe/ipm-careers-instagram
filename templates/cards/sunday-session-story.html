@@ -1,0 +1,40 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Weekly "Sunday session with a senior" story, 1080x1920. Casual, native-story look, no sales copy.
+     node tools/render-html.mjs templates/cards/sunday-session-story.html out/x.jpg 1080 1920 "shot=<abs path>&name=...&college=...&topic=..."
+     The screenshot MUST already have every student's face and name blurred. -->
+<style>
+@font-face{font-family:I;src:url(../../public/fonts/inter.woff2);font-weight:100 900}
+@font-face{font-family:H;src:url(../../public/fonts/shantell-sans.woff2);font-weight:300 800}
+*{margin:0;box-sizing:border-box}
+body{width:1080px;height:1920px;position:relative;overflow:hidden;background:#141218;font-family:I;color:#fff}
+.bg{position:absolute;inset:-80px;background-size:cover;background-position:center;filter:blur(60px) saturate(1.2) brightness(.45)}
+.tag{position:absolute;left:80px;top:300px;font:600 40px H;color:#FFD84D;transform:rotate(-2deg);transform-origin:left}
+.lines{position:absolute;left:72px;top:380px;display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.lines span{display:inline-block;background:#fff;color:#16121a;font:800 60px/1.15 I;letter-spacing:-1px;padding:8px 22px 12px;border-radius:16px}
+.lines span.y{background:#FFD84D}
+.shot{position:absolute;left:40px;width:1000px;border-radius:26px;box-shadow:0 30px 70px rgba(0,0,0,.55)}
+.sub{position:absolute;left:80px;width:920px;font:600 38px/1.35 I;color:#fff}
+.sub small{display:block;font:500 30px I;color:rgba(255,255,255,.72);margin-top:10px}
+.hand{position:absolute;right:80px;font:600 36px H;color:#fff;opacity:.9;transform:rotate(-3deg)}
+</style></head><body>
+<div class="bg" id="bg"></div>
+<div class="tag">sunday sessions ✨</div>
+<div class="lines" id="lines"><span>Today's Sunday session</span><span>with our senior</span><span class="y" id="nm"></span></div>
+<img class="shot" id="shot">
+<div class="sub" id="sub"></div>
+<script>
+const q=new URLSearchParams(location.search), $=id=>document.getElementById(id);
+const shot=q.get('shot')||'', name=q.get('name')||'Name', college=q.get('college')||'', topic=q.get('topic')||'';
+$('nm').textContent=name+' 🎓';
+$('bg').style.backgroundImage=`url("${shot}")`;
+const img=$('shot'); img.src=shot;
+img.onload=()=>{
+  const linesBottom=$('lines').getBoundingClientRect().bottom;
+  const h=1000*img.naturalHeight/img.naturalWidth;
+  const top=Math.max(linesBottom+56, 720);
+  img.style.top=top+'px';
+  const sub=$('sub'); sub.style.top=(top+h+44)+'px';
+  sub.innerHTML=(college?`<b>${college}</b>`:'')+(topic?`<small>${topic}</small>`:'');
+};
+</script>
+</body></html>
