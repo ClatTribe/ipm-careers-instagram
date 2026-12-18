@@ -1,0 +1,23 @@
+{
+ "hook": "60 seconds.<br><span>No calculator.</span>",
+ "src": "QUANT TRICK · NUMBER SYSTEM",
+ "q": "What is the <b>unit digit</b> of <b>7<sup>2027</sup></b>?",
+ "opts": [
+  "1",
+  "3",
+  "7",
+  "9"
+ ],
+ "rough": [
+  "rough work:",
+  "7, 49, 343, 2401, …",
+  "unit digits: 7, 9, 3, 1",
+  "repeats every 4 → 2027 ÷ 4",
+  "remainder = … ?"
+ ],
+ "voice": {
+  "file": "media/reels/voice/2026-12-18.mp3",
+  "a": 0.0,
+  "z": 4.52
+ }
+}

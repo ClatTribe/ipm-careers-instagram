@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-18",
+ "id": "unit-digit-7-pow-2027",
+ "video": "media/reels/2026-12-18.mp4",
+ "format": "Exam-desk POV question reel (approved 27 Nov): voice reads the question (ElevenLabs Monika Sogam), rough work writes itself, answer pinned in comments; tools/make-desk.mjs",
+ "caption": "60 seconds. No calculator. ⏱\n\nWhat is the unit digit of 7^2027?\n\n(a) 1  (b) 3  (c) 7  (d) 9\n\nOne small trick and this takes 10 seconds.\n\nComment your answer 👇 Answer is pinned.\n\n#IPMAT #IPMAT2027 #IPMATQuant #IPMCareers",
+ "answer": "(b) 3. Unit digits of powers of 7 repeat every 4: 7, 9, 3, 1. 2027 ÷ 4 leaves remainder 3, so the unit digit is the 3rd in the cycle: 3.",
+ "claims": [
+  {
+   "text": "answer 3",
+   "source": "worked out: powers of 7 end in 7, 9, 3, 1 (cycle of 4); 2027 mod 4 = 3; checked by code pow(7, 2027, 10) = 3"
+  }
+ ],
+ "youtube": {
+  "title": "Unit digit of 7^2027 in 10 seconds? The cycle trick #ipmat #shorts",
+  "description": "What is the unit digit of 7^2027? (a) 1 (b) 3 (c) 7 (d) 9. Answer is pinned.\n\n#IPMAT #IPMAT2027 #IPMATQuant #IPMCareers",
+  "tags": [
+   "IPMAT",
+   "IPMAT 2027",
+   "IPMAT quant",
+   "unit digit",
+   "cyclicity",
+   "number system",
+   "quant trick",
+   "IPM Careers"
+  ]
+ }
+}
