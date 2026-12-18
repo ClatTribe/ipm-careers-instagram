@@ -1,0 +1,103 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:P;font-weight:900;src:url(pop900.woff2)}
+@font-face{font-family:P;font-weight:800;src:url(pop800.woff2)}
+@font-face{font-family:P;font-weight:600;src:url(pop600.woff2)}
+@font-face{font-family:H;src:url(shantell-sans.woff2)}
+@font-face{font-family:F;src:url(fraunces.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{position:relative;background:#FBF6EA;font-family:P;color:#1d2340}
+.paper{position:absolute;inset:0;background:
+ repeating-linear-gradient(0deg,transparent 0 63px,rgba(60,90,160,.10) 63px 65px),
+ radial-gradient(circle at 50% 40%,#fffdf6,#f6efdc)}
+.air{position:absolute;inset:0;border:34px solid transparent;border-image:repeating-linear-gradient(45deg,#d0262f 0 34px,#fbf6ea 34px 52px,#1f3c88 52px 86px,#fbf6ea 86px 104px) 34}
+.top{position:absolute;left:0;right:0;top:92px;text-align:center;font-weight:800;font-size:30px;letter-spacing:4px;color:#1f3c88}
+.src{position:absolute;left:0;right:0;bottom:84px;text-align:center;font-weight:600;font-size:24px;color:#6d6a63}
+.el{position:absolute;left:0;right:0;text-align:center;will-change:transform,opacity}
+.big{font-weight:900;font-size:112px;line-height:1.05;letter-spacing:-1px}
+.mid{font-weight:800;font-size:76px;line-height:1.15}
+.hand{font-family:H;font-weight:700;color:#d0262f}
+.serif{font-family:F;font-style:italic}
+.hl{background:linear-gradient(transparent 55%,#FFE14D 55%);padding:0 10px}
+/* envelope */
+.env{position:absolute;width:330px;height:220px;background:#fff;border:6px solid #1d2340;border-radius:10px;box-shadow:0 14px 30px rgba(0,0,0,.12)}
+.env svg{position:absolute;left:-6px;top:-6px}
+.env .no{position:absolute;right:18px;bottom:12px;font-weight:900;font-size:54px;color:#1f3c88}
+.stamp{position:absolute;border:8px solid #d0262f;color:#d0262f;font-weight:900;letter-spacing:4px;padding:10px 26px;border-radius:12px;background:rgba(251,246,234,.5)}
+.card{position:absolute;left:110px;right:110px;background:#fff;border-radius:26px;box-shadow:0 18px 40px rgba(20,30,70,.13);padding:34px 40px;text-align:left}
+.lab{font-weight:800;font-size:30px;letter-spacing:3px;color:#fff;display:inline-block;padding:6px 18px;border-radius:10px;margin-bottom:14px}
+.ctext{font-weight:800;font-size:62px;line-height:1.2}
+.arrow{position:absolute;left:50%;width:10px;margin-left:-5px;background:#1d2340;border-radius:5px}
+.chk{position:absolute;left:170px;right:120px;display:flex;align-items:center;gap:30px;font-weight:800;font-size:68px}
+.box{width:92px;height:92px;border:7px solid #1d2340;border-radius:14px;position:relative;flex:none;background:#fff}
+.tick{position:absolute;left:8px;top:-20px;font-family:H;font-weight:700;font-size:96px;color:#1a9d4b;line-height:1}
+.cta{position:absolute;left:90px;right:90px;top:690px;background:#1f3c88;color:#fff;border-radius:34px;padding:56px 40px;text-align:center;box-shadow:0 20px 44px rgba(31,60,136,.35)}
+</style></head><body>
+<div class="paper"></div>
+<div class="top">IIM BANGALORE UG · APPLICATION</div>
+
+<div class="el big" id="a1" style="top:520px;font-size:88px">Your IIMB<br>application closes<br><span class="hand" style="font-size:120px">tomorrow</span></div>
+<div class="el" id="a2" style="top:1010px"><span style="display:inline-block;background:#1d2340;color:#fff;font-weight:900;font-size:64px;padding:14px 34px;border-radius:16px">21 DEC · 5:00 PM IST</span></div>
+<div class="stamp" id="a3" style="left:200px;top:1170px;font-size:92px">NO EXTENSION</div>
+
+<div class="el" id="b1" style="top:600px"><div style="font-weight:900;font-size:330px;line-height:.9;color:#d0262f">3</div><div class="big serif" style="font-size:110px">checks</div><div class="mid" style="margin-top:20px">before you hit submit</div></div>
+
+<div class="el" id="c0" style="top:470px"><span class="lab" style="background:#1f3c88;font-size:34px">CHECK 1</span><div class="big">Documents</div></div>
+<div class="chk" id="c1" style="top:740px;font-size:52px;left:130px"><div class="box"><div class="tick" id="k1">✓</div></div>Class 10 marksheet + certificate</div>
+<div class="chk" id="c2" style="top:950px;font-size:52px;left:130px"><div class="box"><div class="tick" id="k2">✓</div></div>Your SOP</div>
+<div class="chk" id="c3" style="top:1100px;font-size:52px;left:130px"><div class="box"><div class="tick" id="k3">✓</div></div>Category / PwD certificate (if any)</div>
+<div class="el mid hand" id="c4" style="top:1330px;font-size:58px">Upload all the form asks for</div>
+
+<div class="el" id="d0" style="top:470px"><span class="lab" style="background:#1f3c88;font-size:34px">CHECK 2</span><div class="big" style="font-size:100px">Reference letters</div></div>
+<div class="env" id="e1" style="left:150px;top:780px"><svg width="330" height="220"><path d="M6 6 L165 120 L324 6" fill="none" stroke="#1d2340" stroke-width="6" stroke-linejoin="round"/></svg><div class="no">1</div></div>
+<div class="env" id="e2" style="left:600px;top:780px"><svg width="330" height="220"><path d="M6 6 L165 120 L324 6" fill="none" stroke="#1d2340" stroke-width="6" stroke-linejoin="round"/></svg><div class="no">2</div></div>
+<div class="stamp" id="d3" style="left:180px;top:1020px;font-size:84px;white-space:nowrap">BOTH MUST BE IN</div>
+<div class="el mid" id="d4" style="top:1215px;font-size:58px">No letters = form <span class="hl">won't submit</span></div>
+<div class="el mid hand" id="d5" style="top:1320px;font-size:60px">Not yet?<br>Call your teacher aaj hi</div>
+
+<div class="el" id="f0" style="top:470px"><span class="lab" style="background:#1f3c88;font-size:34px">CHECK 3</span><div class="big" style="font-size:96px">Don't wait for</div></div>
+<div class="el" id="f1" style="top:680px"><span style="position:relative;display:inline-block;font-weight:900;font-size:170px;color:#1d2340">4:59 PM<svg style="position:absolute;left:-20px;top:40%;width:110%;height:60px" viewBox="0 0 100 10" preserveAspectRatio="none"><path d="M2 6 C 30 2, 60 9, 98 3" stroke="#d0262f" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg></span></div>
+<div class="stamp" id="f2" style="left:230px;top:930px;font-size:80px;white-space:nowrap">SUBMIT EARLY</div>
+<div class="card" id="f3" style="top:1150px"><div class="ctext" style="font-size:54px">Your interview schedule comes <span class="hl">only after you submit</span></div></div>
+<div class="el" id="f4" style="top:1420px;font-weight:600;font-size:30px;color:#6d6a63">Tip from IPM Careers mentors</div>
+
+<div class="el big" id="g0" style="top:560px">SOP doubts?</div>
+<div class="card" id="g1" style="top:800px;text-align:center"><div class="ctext">▶ Watch <span class="hl">Deepak sir's SOP video</span> on our channel</div></div>
+
+<div class="el mid" id="h0" style="top:500px">Full IIMB interview prep</div>
+<div class="cta" id="h1"><div style="font-weight:900;font-size:120px;line-height:1">₹99</div>
+ <div style="font-weight:800;font-size:48px;margin-top:14px">IIMB Interview Prep</div>
+ <div style="font-weight:600;font-size:34px;margin-top:22px;opacity:.9">ipmcareer.com/iimb-interview-prep</div></div>
+<div class="el mid hand" id="h2" style="top:1240px;font-size:56px">Link in the pinned comment 📌</div>
+
+<div class="src">Sources: IIMB UG Admission Procedure 2027-31 and IIMB shortlist email</div>
+<div class="air"></div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x,a,b)=>Math.max(a,Math.min(b,x));
+const ease=x=>1-Math.pow(1-cl(x,0,1),3);
+const back=x=>{x=cl(x,0,1);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+// show element between a and b: slide-up in, fade out
+function show(id,a,b,mode){const e=$(id),t=window._t;let o=0,tr='';
+ if(t>=a-0.01&&t<b+0.25){const i=(t-a)/0.35, out=cl((t-b)/0.25,0,1);
+  if(mode==='pop'){const s=0.6+0.4*back(i);tr=`scale(${s})`;o=cl(i*2,0,1)}
+  else if(mode==='stamp'){const s=1.8-0.8*ease((t-a)/0.18);tr=`rotate(-8deg) scale(${s})`;o=cl((t-a)/0.08,0,1)}
+  else if(mode==='left'){tr=`translateX(${-120*(1-ease(i))}px)`;o=ease(i)}
+  else {tr=`translateY(${60*(1-ease(i))}px)`;o=ease(i)}
+  o*=1-out}
+ e.style.opacity=o;e.style.transform=tr}
+window.render=t=>{window._t=t;
+ show('a1',0.0,5.2);show('a2',2.0,5.2,'pop');show('a3',3.92,5.2,'stamp');
+ show('b1',5.28,8.2,'pop');
+ show('c0',8.32,19.5);show('c1',10.1,19.5,'left');show('c2',12.3,19.5,'left');show('c3',13.5,19.5,'left');show('c4',16.6,19.5,'left');
+ [['k1',11.36],['k2',12.4],['k3',15.16]].forEach(([id,a])=>{const e=$(id);const p=cl((t-a)/0.2,0,1);e.style.opacity=t<19.5?p:0;e.style.transform=`scale(${0.4+0.6*back(p)})`});
+ show('d0',19.56,28.15);show('e1',21.44,28.15,'pop');show('e2',21.6,28.15,'pop');show('d3',21.92,28.15,'stamp');show('d4',23.04,28.15);show('d5',25.28,28.15,'left');
+ show('f0',28.24,35.3);show('f1',29.6,35.3,'pop');show('f2',30.84,35.3,'stamp');show('f3',32.0,35.3);show('f4',32.2,35.3);
+ show('g0',35.36,39.15,'pop');show('g1',36.48,39.15);
+ show('h0',39.2,99);show('h1',40.8,99,'pop');show('h2',42.4,99,'left');
+};
+window.render(0);
+</script>
+</body></html>

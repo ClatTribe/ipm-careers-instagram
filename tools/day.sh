@@ -27,7 +27,9 @@ if [ "$MODE" = "post" ]; then
   node tools/check.mjs "$F" || { log "FAIL: safety check"; exit 1; }
   RM=$(node -e "const c=require('./$F').content||{}; if(c.type==='route-map') console.log(c.data)")
   IMG=$(node -e "const c=require('./$F').content||{}; if(c.type==='image') console.log(c.image)")
-  if [ -n "$IMG" ]; then mkdir -p "out/white/$DATE" && rm -f out/white/$DATE/slide-*.png && cp "$IMG" "out/white/$DATE/slide-1.png" && echo "RENDERED out/white/$DATE (1 ready-made image)" | tee "out/$DATE-render.log"   # single ready-made image
+  IMGS=$(node -e "const c=require('./$F').content||{}; if(c.type==='images') console.log(c.images.join(' '))")
+  if [ -n "$IMGS" ]; then mkdir -p "out/white/$DATE" && rm -f out/white/$DATE/slide-*.png && i=1 && for f in $IMGS; do cp "$f" "out/white/$DATE/slide-$i.png"; i=$((i+1)); done && echo "RENDERED out/white/$DATE ($((i-1)) ready-made slides)" | tee "out/$DATE-render.log"   # ready-made carousel slides
+  elif [ -n "$IMG" ]; then mkdir -p "out/white/$DATE" && rm -f out/white/$DATE/slide-*.png && cp "$IMG" "out/white/$DATE/slide-1.png" && echo "RENDERED out/white/$DATE (1 ready-made image)" | tee "out/$DATE-render.log"   # single ready-made image
   elif [ -n "$RM" ]; then node tools/render-route-map.mjs "$RM" "out/white/$DATE" | tee "out/$DATE-render.log"   # route-map carousels
   else node tools/render.mjs --theme=white "$F" | tee "out/$DATE-render.log"; fi
   grep -q WARN "out/$DATE-render.log" && { log "FAIL: text too tall on a slide (see log)"; exit 1; }
