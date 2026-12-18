@@ -65,15 +65,16 @@ body{position:relative;background:#FBF6EA;font-family:P;color:#1d2340}
 
 <!-- S6 deadline -->
 <div class="el big" id="s6t" style="top:500px;font-size:86px">Missed the deadline?</div>
-<div class="stamp" id="st2" style="left:120px;top:720px;font-size:92px">NO EXTENSION</div>
-<div class="card" id="s6c" style="top:1100px"><div class="lab" style="background:#d0262f">AND</div>
+<div class="el" id="s6d" style="top:660px"><span style="display:inline-block;background:#1d2340;color:#fff;font-weight:900;font-size:64px;padding:14px 34px;border-radius:16px">21 DEC · 5:00 PM IST</span></div>
+<div class="stamp" id="st2" style="left:120px;top:860px;font-size:92px">NO EXTENSION</div>
+<div class="card" id="s6c" style="top:1180px"><div class="lab" style="background:#d0262f">AND</div>
  <div class="ctext">No references = your form <span class="hl">won't submit</span></div></div>
 
 <!-- S7 checklist -->
 <div class="el mid" id="s7t" style="top:460px">Message your teacher<br><span class="hand" style="font-size:84px">aaj hi</span>. Send:</div>
 <div class="chk" id="c1" style="top:820px"><div class="box"><div class="tick" id="k1">✓</div></div>Your SOP</div>
 <div class="chk" id="c2" style="top:990px"><div class="box"><div class="tick" id="k2">✓</div></div>2-3 achievements</div>
-<div class="chk" id="c3" style="top:1160px"><div class="box"><div class="tick" id="k3">✓</div></div>The deadline date</div>
+<div class="chk" id="c3" style="top:1160px"><div class="box"><div class="tick" id="k3">✓</div></div>Deadline: 21 Dec</div>
 <div class="el" id="s7n" style="top:1360px;font-weight:600;font-size:30px;color:#6d6a63">Tip from IPM Careers mentors</div>
 
 <!-- S8 CTA -->
@@ -83,7 +84,7 @@ body{position:relative;background:#FBF6EA;font-family:P;color:#1d2340}
  <div style="font-weight:600;font-size:34px;margin-top:22px;opacity:.9">ipmcareer.com/iimb-interview-prep</div></div>
 <div class="el mid hand" id="s8p" style="top:1240px;font-size:56px">Link in the pinned comment 📌</div>
 
-<div class="src">Source: IIM Bangalore UG Admission Procedure 2027-31</div>
+<div class="src">Sources: IIMB UG Admission Procedure 2027-31 and IIMB shortlist email</div>
 <div class="air"></div>
 <script>
 const $=id=>document.getElementById(id);
@@ -107,7 +108,7 @@ window.render=t=>{window._t=t;
  show('s5a',15.28,22.3);
  {const e=$('s5ar'),t0=18.55;const p=ease((t-t0)/0.3);e.style.opacity=(t>=t0&&t<22.4)?1:0;e.style.transform=`scaleY(${p})`;e.style.transformOrigin='top'}
  show('s5b',18.72,22.3);
- show('s6t',22.4,27.5);show('st2',23.52,27.5,'stamp');show('s6c',24.64,27.5);
+ show('s6t',22.4,27.5);show('s6d',22.75,27.5,'pop');show('st2',23.52,27.5,'stamp');show('s6c',24.64,27.5);
  show('s7t',27.6,34.15);show('c1',29.9,34.15,'left');show('c2',30.1,34.15,'left');show('c3',30.3,34.15,'left');
  [['k1',30.64],['k2',31.96],['k3',32.96]].forEach(([id,a])=>{const e=$(id);const p=cl((t-a)/0.2,0,1);e.style.opacity=t<34.15?p:0;e.style.transform=`scale(${0.4+0.6*back(p)})`});
  show('s7n',30.3,34.15);

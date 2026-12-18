@@ -29,5 +29,29 @@
    "what": "Interview Simulator Q1 (answer)",
    "sticker": "Link sticker to https://register.ipmcareer.com/pi-batch (text: Book for ₹99) next to the yellow sticky note"
   }
+ ],
+ "2026-12-19": [
+  {
+   "time": "10:00 AM",
+   "image": "media/stories/iimb-deadline-19dec.png",
+   "what": "IIMB application deadline countdown: 2 days left (21 Dec, 5 PM)",
+   "sticker": "Link sticker to https://ipmcareer.com/iimb-interview-prep (text: ₹99 IIMB Prep), placed just under '₹99 IIMB Interview Prep 👇'"
+  }
+ ],
+ "2026-12-20": [
+  {
+   "time": "10:00 AM",
+   "image": "media/stories/iimb-deadline-20dec.png",
+   "what": "IIMB application deadline countdown: 1 day left (21 Dec, 5 PM)",
+   "sticker": "Link sticker to https://ipmcareer.com/iimb-interview-prep (text: ₹99 IIMB Prep), placed just under '₹99 IIMB Interview Prep 👇'"
+  }
+ ],
+ "2026-12-21": [
+  {
+   "time": "9:00 AM",
+   "image": "media/stories/iimb-deadline-21dec.png",
+   "what": "IIMB application deadline: last day, closes 5 PM today",
+   "sticker": "Link sticker to https://ipmcareer.com/iimb-interview-prep (text: ₹99 IIMB Prep), placed just under '₹99 IIMB Interview Prep 👇'"
+  }
  ]
 }
