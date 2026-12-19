@@ -1,0 +1,66 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:B;src:url(BebasNeue-400n.woff2)}
+@font-face{font-family:O;font-weight:700;src:url(Oswald-700n.woff2)}
+@font-face{font-family:O;font-weight:600;src:url(Oswald-600n.woff2)}
+@font-face{font-family:S;font-style:italic;src:url(PlayfairDisplay-700i.woff2)}
+@font-face{font-family:P;font-weight:500;src:url(Poppins-500n.woff2)}
+@font-face{font-family:P;font-weight:700;src:url(Poppins-700n.woff2)}
+@font-face{font-family:P;font-weight:800;src:url(Poppins-800n.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1920px;height:1080px;overflow:hidden;background:transparent}
+.el{position:absolute;opacity:0;will-change:transform,opacity}
+.big{font-family:B;color:#fff;letter-spacing:3px;line-height:.9;text-shadow:0 6px 24px rgba(0,0,0,.55),0 2px 4px rgba(0,0,0,.6);-webkit-text-stroke:2px rgba(20,20,20,.35)}
+.red{color:#FF3B30}
+.vs{font-family:S;font-style:italic;font-size:54px;color:#fff;text-shadow:0 3px 14px rgba(0,0,0,.6)}
+.pill{display:inline-block;white-space:nowrap;font-family:B;font-size:88px;letter-spacing:3px;padding:10px 30px 0;border-radius:16px;color:#fff;box-shadow:0 12px 30px rgba(0,0,0,.35)}
+.ital{font-family:S;font-style:italic;color:#fff;text-shadow:0 3px 16px rgba(0,0,0,.6)}
+.card{background:#fff;border-radius:22px;box-shadow:0 18px 40px rgba(0,0,0,.28);padding:22px 30px;font-family:P;color:#151515}
+.lab{display:inline-block;background:#6C3BD1;color:#fff;font-family:P;font-weight:700;font-size:28px;letter-spacing:2px;padding:6px 16px;border-radius:30px}
+#logo{position:absolute;right:46px;bottom:36px;width:190px;opacity:.88;filter:drop-shadow(0 2px 6px rgba(0,0,0,.45))}
+</style></head><body>
+<!-- hook: two words -->
+<div class="el" id="w1" style="left:1160px;top:190px"><div class="big" style="font-size:170px">APPR<span class="red" id="ra">A</span>ISED</div></div>
+<div class="el" id="wvs" style="left:1420px;top:372px"><div class="vs">vs</div></div>
+<div class="el" id="w2" style="left:1160px;top:440px"><div class="big" style="font-size:170px">APPRISED</div></div>
+<svg class="el" id="circ" style="left:1388px;top:170px" width="140" height="190" viewBox="0 0 140 190"><ellipse cx="70" cy="95" rx="60" ry="84" fill="none" stroke="#FF3B30" stroke-width="7" stroke-dasharray="560" stroke-dashoffset="0" transform="rotate(-6 70 95)"/></svg>
+<div class="el" id="one" style="left:1560px;top:130px"><div class="ital" style="font-size:50px">1 letter</div></div>
+<div class="el" id="m4" style="left:1170px;top:650px"><div class="pill" style="background:#FF3B30">-4 MARKS</div></div>
+<div class="el" id="ip" style="left:1170px;top:775px"><div class="pill" style="background:#151515">IPMAT 2025</div></div>
+<!-- real pyq -->
+<div class="el" id="pyq" style="left:1180px;top:300px"><div class="big" style="font-size:150px">REAL PYQ</div><div class="ital" style="font-size:58px;margin-top:6px">from IPMAT 2025</div></div>
+<!-- title card -->
+<div class="el" id="tc" style="left:1150px;top:250px">
+ <div class="big" style="font-size:230px"><span style="color:#FFD23F">18</span> WEEKS</div>
+ <div class="big" style="font-size:150px;margin-top:4px">LEFT</div>
+ <div style="margin-top:22px"><span class="lab" style="font-size:34px;padding:8px 22px">EPISODE 2</span></div></div>
+<div class="el" id="va" style="left:1170px;top:170px"><div class="ital" style="font-size:64px">+ today:</div><div class="big" style="font-size:170px">VERBAL<br>ABILITY</div></div>
+<!-- ep1 lower third -->
+<div class="el card" id="lt" style="left:70px;top:830px;display:flex;align-items:center;gap:22px">
+ <span class="lab">EPISODE 1</span><span style="font-weight:700;font-size:42px">Missed it? Link in the comments</span><span id="arr" style="font-weight:800;font-size:40px;color:#6C3BD1">↓</span></div>
+<img id="logo" src="logo-white.png">
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x,a,b)=>Math.max(a,Math.min(b,x));
+const ease=x=>1-Math.pow(1-cl(x,0,1),3);
+const back=x=>{x=cl(x,0,1);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+function pop(id,a,b,mode){const e=$(id),t=window._t;let o=0,tr='';
+ if(t>=a-0.01&&t<b+0.2){const i=(t-a)/0.28,out=cl((t-b)/0.2,0,1);
+  if(mode==='slide'){tr=`translateX(${-80*(1-ease(i))}px)`;o=ease(i)}
+  else if(mode==='up'){tr=`translateY(${50*(1-ease(i))}px)`;o=ease(i)}
+  else {tr=`scale(${0.55+0.45*back(i)})`;o=cl(i*2,0,1)}
+  o*=1-out}
+ e.style.opacity=o;e.style.transform=tr;e.style.transformOrigin='left center'}
+window.render=t=>{window._t=t;
+ pop('w1',0.15,10.95);pop('wvs',0.45,10.95,'up');pop('w2',0.6,10.95);
+ {const e=$('circ');const a=5.64;const p=cl((t-a)/0.45,0,1);e.style.opacity=(t>=a&&t<11.1)?1:0;e.querySelector('ellipse').setAttribute('stroke-dashoffset',560*(1-p))}
+ pop('one',5.9,10.95,'up');
+ pop('m4',8.64,10.95);pop('ip',9.48,10.95);
+ pop('pyq',11.1,14.73);
+ pop('tc',17.18,21.18);
+ pop('va',21.34,22.88);
+ pop('lt',23.28,30.1,'slide');
+ {const e=$('arr');e.style.transform=`translateY(${t>27.51?6*Math.sin((t-27.51)*9):0}px)`}
+};
+window.render(0);
+</script></body></html>

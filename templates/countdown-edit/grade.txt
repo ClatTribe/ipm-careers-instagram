@@ -1,0 +1,1 @@
+colorchannelmixer=rr=1.0:gg=0.962:bb=0.9,eq=contrast=1.05:saturation=1.06:brightness=0.01,vignette=angle=0.22
