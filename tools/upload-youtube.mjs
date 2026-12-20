@@ -38,7 +38,7 @@ if (!CHECK && !(jsonPath ?? "").endsWith(".json")) {
 }
 const missing = ["IPM_YOUTUBE_CLIENT_ID", "IPM_YOUTUBE_CLIENT_SECRET", "IPM_YOUTUBE_REFRESH_TOKEN"].filter((k) => !process.env[k]);
 
-let body, file;
+let body, file, thumb, isLong;
 if (!CHECK) {
   const reel = JSON.parse(readFileSync(jsonPath, "utf8"));
   const yt = reel.youtube ?? {};
@@ -48,7 +48,9 @@ if (!CHECK) {
   const firstLine = caption.split("\n").find((l) => l.trim()) ?? reel.id;
   const title = (yt.title ?? firstLine).replace(/\s+/g, " ").trim().slice(0, 100);
   const desc = yt.description ?? caption;
-  const description = (desc.includes("#Shorts") ? desc : `${desc}\n\n#Shorts`).slice(0, 5000);
+  const description = (yt.long || desc.includes("#Shorts") ? desc : `${desc}\n\n#Shorts`).slice(0, 5000); // long-form videos ("long": true) are not tagged as Shorts
+  thumb = yt.thumbnail;
+  isLong = !!yt.long;
   const future = publishAt && new Date(publishAt).getTime() > Date.now() + 2 * 60 * 1000;
   body = {
     snippet: { title, description, tags: (yt.tags ?? hashtags).slice(0, 15), categoryId: "27", defaultLanguage: "en", defaultAudioLanguage: "en" },
@@ -130,8 +132,14 @@ async function main() {
   const result = await put.json();
   if (!put.ok || !result.id) throw new Error(`upload failed (${put.status}): ${JSON.stringify(result.error ?? result)}`);
 
+  if (thumb) {
+    const img = readFileSync(thumb);
+    const tr = await fetch(`https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=${result.id}&uploadType=media`, {
+      method: "POST", headers: { Authorization: `Bearer ${access}`, "Content-Type": thumb.endsWith(".png") ? "image/png" : "image/jpeg", "Content-Length": String(img.length) }, body: img });
+    console.log(tr.ok ? `OK   thumbnail set (${thumb})` : `WARN thumbnail not set (${tr.status}): ${(await tr.text()).slice(0, 300)}`);
+  }
   const status = result.status ?? {};
-  console.log(`DONE youtube https://youtube.com/shorts/${result.id}`);
+  console.log(`DONE youtube https://${isLong ? "youtu.be/" : "youtube.com/shorts/"}${result.id}`);
   console.log(`     privacy=${status.privacyStatus}${status.publishAt ? ` goes public at ${status.publishAt}` : ""}`);
   if (!PRIVATE && status.privacyStatus !== "public" && !status.publishAt) {
     console.log("WARN youtube video is not public: the Google project may need Google's API audit (see README).");
