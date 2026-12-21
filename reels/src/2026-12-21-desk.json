@@ -1,0 +1,25 @@
+{
+ "hook": "60 seconds.<br><span>No calculator.</span>",
+ "src": "LOGICAL REASONING · SEATING",
+ "q": "<b>A, B, C, D, E</b> sit in a row facing north. <b>C</b> is in the middle. <b>A</b> is to the immediate left of C. <b>B</b> sits at one end, but not next to A. <b>E</b> is not at an end. Who sits at the <b>left end</b>?",
+ "opts": [
+  "A",
+  "B",
+  "D",
+  "E"
+ ],
+ "rough": [
+  "rough work:",
+  "_ _ C _ _   (C in the middle)",
+  "_ A C _ _   (A left of C)",
+  "B at an end → B = 5",
+  "E not at an end → … ?"
+ ],
+ "voice": {
+  "file": "media/reels/voice/2026-12-21.mp3",
+  "a": 0.0,
+  "z": 17.24
+ },
+ "roughTop": 755,
+ "ctaTop": 1610
+}

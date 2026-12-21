@@ -43,7 +43,7 @@ window.render=(t)=>{
   // pencil: static, exactly as in the approved still (lies across the bottom-right corner of the sheet)
   h+=`<div style="position:absolute;right:-40px;top:1380px;width:760px;height:46px;background:linear-gradient(#F5C451,#d9a62c);border-radius:6px;transform:rotate(-28deg);box-shadow:0 10px 20px rgba(0,0,0,.35)"><div style="position:absolute;left:-60px;top:0;width:0;height:0;border-top:23px solid transparent;border-bottom:23px solid transparent;border-right:60px solid #e9cfa0"></div><div style="position:absolute;left:-60px;top:17px;width:0;height:0;border-top:6px solid transparent;border-bottom:6px solid transparent;border-right:16px solid #333"></div></div>`;
   h+=`<div class="clock"><i style="transform:rotate(${180+t*24}deg)"></i></div><div class="hook" style="${pop(t)}">${S.hook}</div>`;
-  if(t>=T.cta) h+=`<div style="position:absolute;inset:0;background:rgba(0,0,0,${.6*e((t-T.cta)/.3)})"></div><div class="cta" style="${pop(t-T.cta)}">${S.cta||'Finish it in the comments 👇'}<div>${S.cta2||'Answer pinned in the comments'}</div></div>`;
+  if(t>=T.cta) h+=`<div style="position:absolute;inset:0;background:rgba(0,0,0,${.6*e((t-T.cta)/.3)})"></div><div class="cta" style="${S.ctaTop?`top:${S.ctaTop}px;`:""}${pop(t-T.cta)}">${S.cta||'Finish it in the comments 👇'}<div>${S.cta2||'Answer pinned in the comments'}</div></div>`;
   document.getElementById('s').innerHTML=h;
 };
 </script></body></html>

@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-21",
+ "id": "seating-row-left-end",
+ "video": "media/reels/2026-12-21.mp4",
+ "format": "Exam-desk POV question reel (approved 27 Nov): voice reads the question (ElevenLabs Monika Sogam), rough work writes itself, answer pinned in comments; tools/make-desk.mjs",
+ "caption": "60 seconds. No calculator. ⏱\n\nA, B, C, D, E sit in a row facing north. C is in the middle. A is to the immediate left of C. B sits at one end, but not next to A. E is not at an end.\n\nWho sits at the left end?\n\n(a) A  (b) B  (c) D  (d) E\n\nPlace one clue at a time and it falls into place.\n\nComment your answer 👇 Answer is pinned.\n\n#IPMAT #IPMAT2027 #LogicalReasoning #IPMCareers",
+ "answer": "(c) D. C is 3rd, A is 2nd. B is at an end but not next to A, so B is 5th. E is not at an end, so E is 4th. That leaves D at the left end. Order left to right: D, A, C, E, B.",
+ "claims": [
+  {
+   "text": "answer D",
+   "source": "original puzzle, checked by computer: all 120 orders tested, exactly one fits all clues (D, A, C, E, B)"
+  }
+ ],
+ "youtube": {
+  "title": "5 friends, 4 clues: who sits at the left end? 60 sec #ipmat #shorts",
+  "description": "A, B, C, D, E sit in a row facing north. C is in the middle. A is to the immediate left of C. B sits at one end, but not next to A. E is not at an end. Who sits at the left end? (a) A (b) B (c) D (d) E. Answer is pinned.\n\n#IPMAT #IPMAT2027 #LogicalReasoning #IPMCareers",
+  "tags": ["IPMAT", "IPMAT 2027", "IPMAT logical reasoning", "seating arrangement", "linear arrangement", "LR puzzle", "IPM Careers"]
+ }
+}
