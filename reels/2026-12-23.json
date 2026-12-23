@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-23",
+ "id": "pyq-ipmat-2026-integer-pairs-circle",
+ "video": "media/reels/2026-12-23.mp4",
+ "format": "Exam-desk POV question reel (approved 27 Nov): voice reads the question (ElevenLabs Monika Sogam), rough work writes itself, answer pinned in comments; tools/make-desk.mjs",
+ "caption": "60 seconds. No calculator. ⏱\n\nThis came in IPMAT Indore 2026 👀\n\nHow many pairs of integers (x, y) satisfy x² + y² ≤ 10?\n\n(a) 12  (b) 13  (c) 36  (d) 37\n\nGo one value of x at a time and it is pure counting.\n\nComment your answer 👇 Answer is pinned.\n\n#IPMAT #IPMAT2027 #IPMATQuant #IPMCareers",
+ "answer": "(d) 37. Count by x. x = 0: y from −3 to 3, 7 pairs. x = 1 or −1: y² ≤ 9, 7 pairs each, 14. x = 2 or −2: y² ≤ 6, y from −2 to 2, 5 pairs each, 10. x = 3 or −3: y² ≤ 1, 3 pairs each, 6. Total 7 + 14 + 10 + 6 = 37.",
+ "claims": [
+  {
+   "text": "IPMAT Indore 2026 question",
+   "source": "IPM Careers portal PYQ bank, IPMAT Indore 2026, question 377 (verified), answer 37"
+  },
+  {
+   "text": "answer 37",
+   "source": "rechecked by code: all integer pairs with x, y from −4 to 4 tested, exactly 37 satisfy x² + y² ≤ 10 (7, 7, 7 for x = −1, 0, 1; 5 each for x = ±2; 3 each for x = ±3)"
+  }
+ ],
+ "youtube": {
+  "title": "x² + y² ≤ 10: how many integer pairs? IPMAT 2026, 60 sec #ipmat #shorts",
+  "description": "This came in IPMAT Indore 2026. How many pairs of integers (x, y) satisfy x² + y² ≤ 10? (a) 12 (b) 13 (c) 36 (d) 37. 60 seconds, no calculator. Answer is pinned.\n\n#IPMAT #IPMAT2027 #IPMATQuant #IPMCareers",
+  "tags": ["IPMAT", "IPMAT 2027", "IPMAT Indore 2026", "IPMAT previous year questions", "IPMAT quant", "integer solutions", "IPM Careers"]
+ }
+}
