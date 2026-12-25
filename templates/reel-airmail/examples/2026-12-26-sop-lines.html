@@ -1,0 +1,96 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:P;font-weight:900;src:url(pop900.woff2)}
+@font-face{font-family:P;font-weight:800;src:url(pop800.woff2)}
+@font-face{font-family:P;font-weight:600;src:url(pop600.woff2)}
+@font-face{font-family:H;src:url(shantell-sans.woff2)}
+@font-face{font-family:F;src:url(fraunces.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{position:relative;background:#FBF6EA;font-family:P;color:#1d2340}
+.paper{position:absolute;inset:0;background:
+ repeating-linear-gradient(0deg,transparent 0 63px,rgba(60,90,160,.10) 63px 65px),
+ radial-gradient(circle at 50% 40%,#fffdf6,#f6efdc)}
+.air{position:absolute;inset:0;border:34px solid transparent;border-image:repeating-linear-gradient(45deg,#d0262f 0 34px,#fbf6ea 34px 52px,#1f3c88 52px 86px,#fbf6ea 86px 104px) 34}
+.top{position:absolute;left:0;right:0;top:92px;text-align:center;font-weight:800;font-size:30px;letter-spacing:4px;color:#1f3c88}
+.src{position:absolute;left:0;right:0;bottom:84px;text-align:center;font-weight:600;font-size:24px;color:#6d6a63}
+.el{position:absolute;left:0;right:0;text-align:center;will-change:transform,opacity}
+.big{font-weight:900;font-size:112px;line-height:1.05;letter-spacing:-1px}
+.mid{font-weight:800;font-size:76px;line-height:1.15}
+.hand{font-family:H;font-weight:700;color:#d0262f}
+.serif{font-family:F;font-style:italic}
+.hl{background:linear-gradient(transparent 55%,#FFE14D 55%);padding:0 10px}
+/* envelope */
+.env{position:absolute;width:330px;height:220px;background:#fff;border:6px solid #1d2340;border-radius:10px;box-shadow:0 14px 30px rgba(0,0,0,.12)}
+.env svg{position:absolute;left:-6px;top:-6px}
+.env .no{position:absolute;right:18px;bottom:12px;font-weight:900;font-size:54px;color:#1f3c88}
+.stamp{position:absolute;border:8px solid #d0262f;color:#d0262f;font-weight:900;letter-spacing:4px;padding:10px 26px;border-radius:12px;background:rgba(251,246,234,.5)}
+.card{position:absolute;left:110px;right:110px;background:#fff;border-radius:26px;box-shadow:0 18px 40px rgba(20,30,70,.13);padding:34px 40px;text-align:left}
+.lab{font-weight:800;font-size:30px;letter-spacing:3px;color:#fff;display:inline-block;padding:6px 18px;border-radius:10px;margin-bottom:14px}
+.ctext{font-weight:800;font-size:62px;line-height:1.2}
+.arrow{position:absolute;left:50%;width:10px;margin-left:-5px;background:#1d2340;border-radius:5px}
+.chk{position:absolute;left:170px;right:120px;display:flex;align-items:center;gap:30px;font-weight:800;font-size:68px}
+.box{width:92px;height:92px;border:7px solid #1d2340;border-radius:14px;position:relative;flex:none;background:#fff}
+.tick{position:absolute;left:8px;top:-20px;font-family:H;font-weight:700;font-size:96px;color:#1a9d4b;line-height:1}
+.cta{position:absolute;left:90px;right:90px;top:690px;background:#1f3c88;color:#fff;border-radius:34px;padding:56px 40px;text-align:center;box-shadow:0 20px 44px rgba(31,60,136,.35)}
+.row{position:absolute;left:120px;right:120px;display:flex;align-items:center;gap:24px}
+.row .nm{width:330px;font-weight:800;font-size:40px;line-height:1.1;text-align:right}
+.row .bar{height:92px;border-radius:14px;border:6px solid #1d2340;position:relative;transform-origin:left center}
+.row .v{position:absolute;right:-110px;top:4px;font-weight:900;font-size:64px}
+
+.pc{position:absolute;left:100px;right:100px;background:#fff;border-radius:26px;box-shadow:0 18px 40px rgba(20,30,70,.13);padding:30px 36px;display:flex;gap:30px;align-items:center;text-align:left}
+.pc .n{flex:none;width:120px;height:120px;border-radius:22px;color:#fff;font-weight:900;font-size:86px;display:flex;align-items:center;justify-content:center}
+.pc .h{font-weight:900;font-size:50px;line-height:1.1}
+.pc .s{font-weight:600;font-size:36px;line-height:1.25;color:#4b4f63;margin-top:8px}
+</style></head><body>
+<div class="paper"></div>
+<div class="top">IIM BANGALORE UG · INTERVIEW</div>
+
+<div class="el" id="a0" style="top:560px"><div class="serif" style="font-size:150px;line-height:1.05">Your <span class="hl">SOP.</span></div></div>
+<div class="el mid hand" id="a1" style="top:880px;font-size:72px">Can you explain<br>every line of it? &#129300;</div>
+
+<div class="el mid" id="b0" style="top:470px">Read it again today.</div>
+<div class="el" id="b1" style="top:700px"><div style="font-weight:900;font-size:300px;line-height:.9">3</div><div class="mid">kinds of lines</div></div>
+
+<div class="pc" id="c1" style="top:380px"><div class="n" style="background:#1f3c88">1</div><div><div class="h">Big claims</div><div class="s">&ldquo;I love economics.&rdquo;<br>Keep one real example ready.</div></div></div>
+<div class="pc" id="c2" style="top:700px"><div class="n" style="background:#d0262f">2</div><div><div class="h">Achievements</div><div class="s">What exactly you did,<br>and what you learnt.</div></div></div>
+<div class="pc" id="c3" style="top:1020px"><div class="n" style="background:#1a9d4b">3</div><div><div class="h">Future plans</div><div class="s">&ldquo;Data scientist&rdquo;? Know why,<br>and what the job involves.</div></div></div>
+<div class="el" id="c4" style="top:1380px;font-weight:600;font-size:32px;color:#6d6a63">Tip from IPM Careers mentors</div>
+
+<div class="el big" id="d1" style="top:560px;font-size:110px"><span class="hl">Underline</span></div>
+<div class="el mid" id="d2" style="top:740px">every line you<br>can't explain.</div>
+<div class="el mid hand" id="d3" style="top:1020px;font-size:66px">Then prepare your answer &#9997;&#65039;</div>
+
+<div class="el mid" id="h0" style="top:500px">Full IIMB interview prep</div>
+<div class="cta" id="h1"><div style="font-weight:900;font-size:120px;line-height:1">&#8377;99</div>
+ <div style="font-weight:800;font-size:48px;margin-top:14px">IIMB Interview Prep</div>
+ <div style="font-weight:600;font-size:34px;margin-top:22px;opacity:.9">ipmcareer.com/iimb-interview-prep</div></div>
+<div class="el mid hand" id="h2" style="top:1240px;font-size:56px">Link in the pinned comment &#128204;</div>
+
+<div class="src">SOP is a required document: IIMB UG Admission Procedure 2027-31</div>
+<div class="air"></div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x,a,b)=>Math.max(a,Math.min(b,x));
+const ease=x=>1-Math.pow(1-cl(x,0,1),3);
+const back=x=>{x=cl(x,0,1);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+function show(id,a,b,mode){const e=$(id),t=window._t;let o=0,tr='';
+ if(t>=a-0.01&&t<b+0.25){const i=(t-a)/0.35, out=cl((t-b)/0.25,0,1);
+  if(mode==='pop'){const s=0.6+0.4*back(i);tr=`scale(${s})`;o=cl(i*2,0,1)}
+  else if(mode==='stamp'){const s=1.8-0.8*ease((t-a)/0.18);tr=`rotate(-8deg) scale(${s})`;o=cl((t-a)/0.08,0,1)}
+  else if(mode==='left'){tr=`translateX(${-120*(1-ease(i))}px)`;o=ease(i)}
+  else {tr=`translateY(${60*(1-ease(i))}px)`;o=ease(i)}
+  o*=1-out}
+ e.style.opacity=o;e.style.transform=tr}
+function grow(id,a){const e=$(id),p=ease((window._t-a)/0.5);e.style.transform=`scaleX(${Math.max(p,0.001)})`;e.firstChild.style.opacity=cl((window._t-a-0.35)/0.2,0,1)}
+window.render=t=>{window._t=t;
+ show('a0',0.0,5.85,'pop');show('a1',3.25,5.85,'left');
+ show('b0',5.95,9.9);show('b1',8.35,9.9,'pop');
+ show('c1',10.0,28.2,'left');show('c2',16.45,28.2,'left');show('c3',21.4,28.2,'left');show('c4',10.6,28.2);
+ show('d1',28.3,32.5,'pop');show('d2',29.1,32.5);show('d3',31.1,32.5,'left');
+ show('h0',32.6,99);show('h1',34.9,99,'pop');show('h2',36.3,99,'left');
+};
+window.render(0);
+</script>
+</body></html>
