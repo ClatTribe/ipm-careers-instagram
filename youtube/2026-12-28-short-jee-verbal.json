@@ -1,6 +1,6 @@
 {
   "id": "jee-vs-ipmat-short-verbal",
-  "note": "JEE vs IPMAT Short, re-cut to start clean as a standalone Short (owner asked 26 Dec: schedule all 3, start clean). Related video and pinned comment must be set by hand in Studio after it goes public. UPLOAD MISTAKE 26 Dec ~01:20 IST: went PUBLIC immediately (uploader ignored publish_at in the JSON; fixed). Owner to set schedule in Studio.",
+  "note": "JEE vs IPMAT Short, re-cut to start clean as a standalone Short (owner asked 26 Dec: schedule all 3, start clean). Related video and pinned comment must be set by hand in Studio after it goes public. First upload went public by mistake and was deleted by the owner (26 Dec); re-uploaded scheduled.",
   "youtube": {
     "video": "out/jee-vs-ipmat-short-verbal.mp4",
     "title": "The IPMAT Section JEE Never Asks #shorts",
@@ -19,8 +19,8 @@
       "IPMAT cutoff",
       "IPM Careers"
     ],
-    "publish_at": "2026-12-29T17:00:00+05:30",
+    "publish_at": "2026-12-28T17:00:00+05:30",
     "related_video": "https://youtu.be/dcvt-hQpNvw",
-    "url": "https://youtube.com/shorts/Kl-83KQLKnw"
+    "url": "https://youtube.com/shorts/OKg5jAfLIEI"
   }
 }

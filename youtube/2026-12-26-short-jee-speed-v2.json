@@ -1,6 +1,6 @@
 {
   "id": "jee-vs-ipmat-short-speed-v2",
-  "note": "JEE vs IPMAT Short, re-cut to start clean as a standalone Short (owner asked 26 Dec: schedule all 3, start clean). Related video and pinned comment must be set by hand in Studio after it goes public. UPLOAD MISTAKE 26 Dec ~01:20 IST: went PUBLIC immediately (uploader ignored publish_at in the JSON; fixed). Owner to set schedule in Studio.",
+  "note": "JEE vs IPMAT Short, re-cut to start clean as a standalone Short (owner asked 26 Dec: schedule all 3, start clean). Related video and pinned comment must be set by hand in Studio after it goes public. Went public early (26 Dec ~01:20 IST); owner kept it live. Old o2eW3IvRTIs deleted by owner.",
   "youtube": {
     "video": "out/jee-vs-ipmat-short-speed-v2.mp4",
     "title": "IPMAT Gives You 80 Seconds per Question #shorts",
@@ -19,7 +19,7 @@
       "IPMAT speed",
       "IPM Careers"
     ],
-    "publish_at": "2026-12-27T17:00:00+05:30",
+    "publish_at": "2026-12-26T01:20:00+05:30",
     "related_video": "https://youtu.be/dcvt-hQpNvw",
     "url": "https://youtube.com/shorts/EbPVhvWFnxU"
   }
