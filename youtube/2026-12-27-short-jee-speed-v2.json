@@ -1,0 +1,26 @@
+{
+  "id": "jee-vs-ipmat-short-speed-v2",
+  "note": "JEE vs IPMAT Short, re-cut to start clean as a standalone Short (owner asked 26 Dec: schedule all 3, start clean). Related video and pinned comment must be set by hand in Studio after it goes public. UPLOAD MISTAKE 26 Dec ~01:20 IST: went PUBLIC immediately (uploader ignored publish_at in the JSON; fixed). Owner to set schedule in Studio.",
+  "youtube": {
+    "video": "out/jee-vs-ipmat-short-speed-v2.mp4",
+    "title": "IPMAT Gives You 80 Seconds per Question #shorts",
+    "title_options": [
+      "IPMAT Gives You 80 Seconds per Question #shorts",
+      "JEE vs IPMAT: How Much Time per Question? #shorts",
+      "JEE vs IPMAT: Speed Is the Real Difference #shorts"
+    ],
+    "description": "In IPMAT Indore Quant MCQ you get 30 questions in 40 minutes, about 80 seconds each. In JEE you can spend 4 to 5 minutes on one question. Use the options, and learn to skip.\n\nWatch the full JEE vs IPMAT video, all 5 rounds: https://youtu.be/dcvt-hQpNvw\n\nFREE IPMAT mock: https://study.ipmcareer.com/mocks\nJoin our IPMAT Telegram community: https://t.me/ipm_careers\n\n#IPMAT #IPMAT2027 #JEE #IIMIndore #IPMCareers",
+    "pinned_comment": "Full video, all 5 rounds of JEE vs IPMAT: https://youtu.be/dcvt-hQpNvw",
+    "tags": [
+      "IPMAT",
+      "JEE vs IPMAT",
+      "IPMAT Indore",
+      "IPMAT quant",
+      "IPMAT speed",
+      "IPM Careers"
+    ],
+    "publish_at": "2026-12-27T17:00:00+05:30",
+    "related_video": "https://youtu.be/dcvt-hQpNvw",
+    "url": "https://youtube.com/shorts/EbPVhvWFnxU"
+  }
+}

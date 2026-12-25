@@ -28,7 +28,7 @@ const arg = (name) => {
 const CHECK = process.argv.includes("--check");
 const DRY = process.argv.includes("--dry-run");
 const PRIVATE = process.argv.includes("--private");
-const publishAt = arg("--publish-at");
+let publishAt = arg("--publish-at"); // falls back to youtube.publish_at in the JSON (below)
 const CHANNEL = (process.env.IPM_YOUTUBE_CHANNEL_HANDLE || "@ipmcareers").toLowerCase();
 const jsonPath = process.argv[2];
 
@@ -42,6 +42,11 @@ let body, file, thumb, isLong;
 if (!CHECK) {
   const reel = JSON.parse(readFileSync(jsonPath, "utf8"));
   const yt = reel.youtube ?? {};
+  publishAt = publishAt ?? yt.publish_at;
+  if (publishAt && !PRIVATE && new Date(publishAt).getTime() <= Date.now() + 2 * 60 * 1000) {
+    console.error(`refusing: publish time ${publishAt} is not in the future (would go public immediately). Fix publish_at or pass --private.`);
+    process.exit(2);
+  }
   file = yt.video ?? reel.video; // YouTube can get its own cut (e.g. with the answer reveal)
   const caption = reel.caption ?? "";
   const hashtags = [...caption.matchAll(/#(\w+)/g)].map((m) => m[1]);

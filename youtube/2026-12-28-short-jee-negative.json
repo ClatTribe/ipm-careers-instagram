@@ -1,0 +1,26 @@
+{
+  "id": "jee-vs-ipmat-short-negative",
+  "note": "JEE vs IPMAT Short, re-cut to start clean as a standalone Short (owner asked 26 Dec: schedule all 3, start clean). Related video and pinned comment must be set by hand in Studio after it goes public. UPLOAD MISTAKE 26 Dec ~01:20 IST: went PUBLIC immediately (uploader ignored publish_at in the JSON; fixed). Owner to set schedule in Studio.",
+  "youtube": {
+    "video": "out/jee-vs-ipmat-short-negative.mp4",
+    "title": "JEE vs IPMAT: When Should You Guess? #shorts",
+    "title_options": [
+      "JEE vs IPMAT: When Should You Guess? #shorts",
+      "The JEE Habit That Costs You in IPMAT #shorts",
+      "IPMAT Short Answer: +4 or 0 #shorts"
+    ],
+    "description": "In JEE every question is +4 / -1, so the habit is: not sure, leave it. In IPMAT Indore Short Answer it is +4 or 0, so there is nothing to lose. Attempt it. Control the JEE instinct.\n\nWatch the full JEE vs IPMAT video, all 5 rounds: https://youtu.be/dcvt-hQpNvw\n\nFREE IPMAT mock: https://study.ipmcareer.com/mocks\nJoin our IPMAT Telegram community: https://t.me/ipm_careers\n\n#IPMAT #IPMAT2027 #JEE #IIMIndore #IPMCareers",
+    "pinned_comment": "Full video, all 5 rounds of JEE vs IPMAT: https://youtu.be/dcvt-hQpNvw",
+    "tags": [
+      "IPMAT",
+      "JEE vs IPMAT",
+      "IPMAT Indore",
+      "negative marking",
+      "IPMAT short answer",
+      "IPM Careers"
+    ],
+    "publish_at": "2026-12-28T17:00:00+05:30",
+    "related_video": "https://youtu.be/dcvt-hQpNvw",
+    "url": "https://youtube.com/shorts/vnXq9JoJrSw"
+  }
+}
