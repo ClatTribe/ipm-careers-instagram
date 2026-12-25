@@ -39,3 +39,6 @@
 - Write it the way Vivek talks: short lines, one idea per line, a clear payoff, and one call to action at the end.
 - Expected cutoffs: research official documents and what other coaching sites say (never name them in content), then give our own clearly labelled estimate.
 - IIM Bangalore's UG programme is BSc (Hons) Data Science / Economics, not a BBA.
+
+## Presenter names (owner, 26 Dec)
+- The presenter in the striped navy sweater (JEE vs IPMAT, Viral IPMAT Advice Rated) is **Dr. Manish Dikshit**. Always spell it Dikshit (not Dixit) and never call him Vivek sir. Check the presenter's name against the script or edit prompt before writing any caption, description or lower third.
