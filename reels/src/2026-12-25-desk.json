@@ -1,0 +1,23 @@
+{
+ "hook": "60 seconds.<br><span>No calculator.</span>",
+ "src": "QUANT TRICK · FACTORS",
+ "q": "How many <b>factors</b> does <b>360</b> have?",
+ "opts": [
+  "18",
+  "20",
+  "24",
+  "30"
+ ],
+ "rough": [
+  "rough work:",
+  "360 = 36 × 10",
+  "= 2³ × 3² × 5¹",
+  "add 1 to each power, multiply:",
+  "(3+1) × (?) × (?) = … ?"
+ ],
+ "voice": {
+  "file": "media/reels/voice/2026-12-25.mp3",
+  "a": 0.0,
+  "z": 3.2
+ }
+}

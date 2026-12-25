@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-25",
+ "id": "quant-factors-of-360",
+ "video": "media/reels/2026-12-25.mp4",
+ "format": "Exam-desk POV question reel (approved 27 Nov): voice reads the question (ElevenLabs Monika Sogam), rough work writes itself, answer pinned in comments; tools/make-desk.mjs",
+ "caption": "60 seconds. No calculator. ⏱\n\nHow many factors does 360 have?\n\n(a) 18  (b) 20  (c) 24  (d) 30\n\nDon't list them one by one. Break 360 into primes and there is a 5-second trick.\n\nComment your answer 👇 Answer is pinned.\n\n#IPMAT #IPMAT2027 #IPMATQuant #IPMCareers",
+ "answer": "(c) 24. 360 = 2³ × 3² × 5¹. Add 1 to each power and multiply: (3 + 1) × (2 + 1) × (1 + 1) = 4 × 3 × 2 = 24. Works for any number: write it as primes, then multiply (power + 1) for each prime.",
+ "claims": [
+  {
+   "text": "360 = 2³ × 3² × 5",
+   "source": "8 × 9 × 5 = 360"
+  },
+  {
+   "text": "answer 24",
+   "source": "rechecked by code: every number from 1 to 360 tested, exactly 24 divide 360"
+  }
+ ],
+ "youtube": {
+  "title": "How many factors does 360 have? 60 sec, no calculator #ipmat #shorts",
+  "title_options": [
+   "How many factors does 360 have? 60 sec, no calculator #ipmat #shorts",
+   "Count the factors of 360 without listing them #ipmat #shorts",
+   "Factors of 360 in 5 seconds: the prime power trick #ipmat #shorts"
+  ],
+  "description": "How many factors does 360 have? (a) 18 (b) 20 (c) 24 (d) 30. 60 seconds, no calculator. Break it into primes first. Answer is pinned.\n\n#IPMAT #IPMAT2027 #IPMATQuant #IPMCareers",
+  "tags": ["IPMAT", "IPMAT 2027", "IPMAT quant", "number of factors", "factors trick", "number system", "IPM Careers"]
+ }
+}
