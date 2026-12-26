@@ -1,108 +1,109 @@
 {
-  "about": "IIMB UG interview series, approved by the owner on 18 Dec 2026 ('make future ones accordingly n send in mail'). Make each item ONE DAY AHEAD in the morning routine, schedule it, and show it in the email as COMING TOMORROW; on its day list it as a normal item. Shorts: templates/reel-airmail (airmail look, Monika Sogam voice 2zRM7PkgwBPiau2jvVXc, eleven_v4, 1 take, mostly English with at most one or two Hindi words, numbers in English e.g. 'ninety-nine rupees', no subtitles, source line, mentor advice labelled 'Tip from IPM Careers mentors', ends on the Rs 99 card). Posts: templates/post-cuecards (indigo cue-card design B, 4:5, 7 slides max, last slide Rs 99 card). No topic may repeat between a Short and a post. Every item ends with 'Rs 99 IIMB Interview Prep, ipmcareer.com/iimb-interview-prep' (one line, not on every slide). Last sales push 7 Jan; after that only 'All the best' content until interviews end. Facts only from the sources listed; no em dashes; check with tools/check.mjs. UPDATE 24 Dec: first interviews are on 9 Jan 2027, so keep the Rs 99 line only until 6 Jan (last push on 6 Jan); from 7 Jan no selling at all, only All the best content.",
-  "facts": {
-    "final_score": "Post-PI: Class 10 overall (standardized) 10, Class 10 maths (standardized) 10, UG Test 40 (standardized composite), Personal interview 40. Pre-PI (shortlist only): UG Test 70, Class 10 overall 15, Class 10 maths 10, gender diversity 5. Source: IIMB UG Admission Procedure 2027-31, https://ug.iimb.ac.in/wp-content/uploads/2026/10/UG-Admissions-Process_2026.pdf",
-    "deadline": "Online application with all documents and reference letters from two referees due 21 Dec 2026, 5:00 PM IST, no extension; shortlist provisional until submitted; interview schedule shared after submission. Source: IIMB shortlist email (owner's screenshot, 18 Dec 2026; never show or quote the candidate's name)",
-    "interviews": "Tentatively 2nd and 3rd week of January 2027. Source: IIMB UG Admission Procedure 2027-31, https://ug.iimb.ac.in/wp-content/uploads/2026/10/UG-Admissions-Process_2026.pdf",
-    "programmes": "B.Sc. (Hons) Data Science (with an Economics minor) and B.Sc. (Hons) Economics (with a Data Science minor), 4-year residential. Source: IIMB UG Admission Procedure 2027-31, https://ug.iimb.ac.in/wp-content/uploads/2026/10/UG-Admissions-Process_2026.pdf",
-    "referees": "Two online reference letters mandatory; teachers who taught the candidate relevant subjects within the last four years; referees submit online; no extension. Source: IIMB UG Admission Procedure 2027-31, https://ug.iimb.ac.in/wp-content/uploads/2026/10/UG-Admissions-Process_2026.pdf",
-    "interview_dates": "IIM B UGAT interview dates (owner video, 24 Dec 2026): some candidates 9 Jan, some 11 Jan, some 18 Jan 2027; each candidate gets their date by email."
+ "about": "IIMB UG interview series, approved by the owner on 18 Dec 2026 ('make future ones accordingly n send in mail'). Make each item ONE DAY AHEAD in the morning routine, schedule it, and show it in the email as COMING TOMORROW; on its day list it as a normal item. Shorts: templates/reel-airmail (airmail look, Monika Sogam voice 2zRM7PkgwBPiau2jvVXc, eleven_v4, 1 take, mostly English with at most one or two Hindi words, numbers in English e.g. 'ninety-nine rupees', no subtitles, source line, mentor advice labelled 'Tip from IPM Careers mentors', ends on the Rs 99 card). Posts: templates/post-cuecards (indigo cue-card design B, 4:5, 7 slides max, last slide Rs 99 card). No topic may repeat between a Short and a post. Every item ends with 'Rs 99 IIMB Interview Prep, ipmcareer.com/iimb-interview-prep' (one line, not on every slide). Last sales push 7 Jan; after that only 'All the best' content until interviews end. Facts only from the sources listed; no em dashes; check with tools/check.mjs. UPDATE 24 Dec: first interviews are on 9 Jan 2027, so keep the Rs 99 line only until 6 Jan (last push on 6 Jan); from 7 Jan no selling at all, only All the best content.",
+ "facts": {
+  "final_score": "Post-PI: Class 10 overall (standardized) 10, Class 10 maths (standardized) 10, UG Test 40 (standardized composite), Personal interview 40. Pre-PI (shortlist only): UG Test 70, Class 10 overall 15, Class 10 maths 10, gender diversity 5. Source: IIMB UG Admission Procedure 2027-31, https://ug.iimb.ac.in/wp-content/uploads/2026/10/UG-Admissions-Process_2026.pdf",
+  "deadline": "Online application with all documents and reference letters from two referees due 21 Dec 2026, 5:00 PM IST, no extension; shortlist provisional until submitted; interview schedule shared after submission. Source: IIMB shortlist email (owner's screenshot, 18 Dec 2026; never show or quote the candidate's name)",
+  "interviews": "Tentatively 2nd and 3rd week of January 2027. Source: IIMB UG Admission Procedure 2027-31, https://ug.iimb.ac.in/wp-content/uploads/2026/10/UG-Admissions-Process_2026.pdf",
+  "programmes": "B.Sc. (Hons) Data Science (with an Economics minor) and B.Sc. (Hons) Economics (with a Data Science minor), 4-year residential. Source: IIMB UG Admission Procedure 2027-31, https://ug.iimb.ac.in/wp-content/uploads/2026/10/UG-Admissions-Process_2026.pdf",
+  "referees": "Two online reference letters mandatory; teachers who taught the candidate relevant subjects within the last four years; referees submit online; no extension. Source: IIMB UG Admission Procedure 2027-31, https://ug.iimb.ac.in/wp-content/uploads/2026/10/UG-Admissions-Process_2026.pdf",
+  "interview_dates": "IIM B UGAT interview dates (owner video, 24 Dec 2026): some candidates 9 Jan, some 11 Jan, some 18 Jan 2027; each candidate gets their date by email."
+ },
+ "items": [
+  {
+   "date": "2026-12-19",
+   "kind": "short",
+   "topic": "Reference letters",
+   "status": "scheduled",
+   "youtube": "https://youtube.com/shorts/IZ_mZb3JnQQ"
   },
-  "items": [
-    {
-      "date": "2026-12-19",
-      "kind": "short",
-      "topic": "Reference letters",
-      "status": "scheduled",
-      "youtube": "https://youtube.com/shorts/IZ_mZb3JnQQ"
-    },
-    {
-      "date": "2026-12-20",
-      "kind": "short",
-      "topic": "3 checks before you hit submit",
-      "status": "scheduled",
-      "youtube": "https://youtube.com/shorts/0irbnoLt4t0"
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "short",
-      "topic": "How 40 interview marks can beat your test rank: your test is only 40 of 100 now; interview 40; Class 10 overall 10 and maths 10 (use facts.final_score; do not claim specific rank changes)",
-      "status": "scheduled",
-      "file": "reels/2026-12-22.json"
-    },
-    {
-      "date": "2026-12-23",
-      "kind": "post",
-      "topic": "15 practice questions (cue cards)",
-      "status": "made",
-      "file": "posts/2026-12-23.json"
-    },
-    {
-      "date": "2026-12-24",
-      "kind": "short",
-      "topic": "'Tell me about yourself' in 30 seconds: a simple 3-part structure (mentor tip)",
-      "status": "scheduled"
-    },
-    {
-      "date": "2026-12-26",
-      "kind": "short",
-      "topic": "Your SOP will be questioned: 3 kinds of SOP lines to be ready to explain (mentor tip; do not claim what panels ask)",
-      "status": "scheduled"
-    },
-    {
-      "date": "2026-12-27",
-      "kind": "post",
-      "topic": "Data Science or Economics: how to answer 'why this programme?' using facts.programmes (cue-card design)"
-    },
-    {
-      "date": "2026-12-29",
-      "kind": "short",
-      "topic": "Mock interview clip 1: good answer vs weak answer",
-      "needs": "Mock interview footage from the owner (adult candidate only, e.g. alumnus or college student; no minors). If not received, ask the owner in the email which topic to use instead and do not upload."
-    },
-    {
-      "date": "2026-12-31",
-      "kind": "post",
-      "topic": "10 economics and data terms to know, with one-line textbook-accurate definitions (cue-card design)"
-    },
-    {
-      "date": "2026-12-31",
-      "kind": "short",
-      "topic": "Mock interview clip 2",
-      "needs": "Same as 29 Dec."
-    },
-    {
-      "date": "2027-01-02",
-      "kind": "short",
-      "topic": "Mock interview clip 3",
-      "needs": "Same as 29 Dec."
-    },
-    {
-      "date": "2027-01-03",
-      "kind": "post",
-      "topic": "7-day current-affairs routine before your interview (mentor advice; no news claims)"
-    },
-    {
-      "date": "2027-01-03",
-      "kind": "short",
-      "topic": "Your first 30 seconds in the interview room: walk in, greet, sit, breathe (mentor tip)"
-    },
-    {
-      "date": "2027-01-05",
-      "kind": "short",
-      "topic": "How to handle a question you don't know (mentor tip)"
-    },
-    {
-      "date": "2027-01-06",
-      "kind": "post",
-      "topic": "Last Rs 99 push: practise with a panel before your interview. After this, no selling until interviews end.",
-      "moved": "from 7 Jan: first interview is 9 Jan, last sales push 3 days before"
-    },
-    {
-      "date": "2027-01-07",
-      "kind": "post",
-      "topic": "Interview-day checklist: reach early, carry what IIMB's interview email lists, calm first 30 seconds (no invented requirements)",
-      "moved": "from 6 Jan (swapped with the last Rs 99 push); no selling, only All the best"
-    }
-  ]
+  {
+   "date": "2026-12-20",
+   "kind": "short",
+   "topic": "3 checks before you hit submit",
+   "status": "scheduled",
+   "youtube": "https://youtube.com/shorts/0irbnoLt4t0"
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "short",
+   "topic": "How 40 interview marks can beat your test rank: your test is only 40 of 100 now; interview 40; Class 10 overall 10 and maths 10 (use facts.final_score; do not claim specific rank changes)",
+   "status": "scheduled",
+   "file": "reels/2026-12-22.json"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "post",
+   "topic": "15 practice questions (cue cards)",
+   "status": "made",
+   "file": "posts/2026-12-23.json"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "short",
+   "topic": "'Tell me about yourself' in 30 seconds: a simple 3-part structure (mentor tip)",
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "short",
+   "topic": "Your SOP will be questioned: 3 kinds of SOP lines to be ready to explain (mentor tip; do not claim what panels ask)",
+   "status": "scheduled"
+  },
+  {
+   "date": "2026-12-27",
+   "kind": "post",
+   "topic": "Data Science or Economics: how to answer 'why this programme?' using facts.programmes (cue-card design)",
+   "status": "made"
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "short",
+   "topic": "Mock interview clip 1: good answer vs weak answer",
+   "needs": "Mock interview footage from the owner (adult candidate only, e.g. alumnus or college student; no minors). If not received, ask the owner in the email which topic to use instead and do not upload."
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "post",
+   "topic": "10 economics and data terms to know, with one-line textbook-accurate definitions (cue-card design)"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "short",
+   "topic": "Mock interview clip 2",
+   "needs": "Same as 29 Dec."
+  },
+  {
+   "date": "2027-01-02",
+   "kind": "short",
+   "topic": "Mock interview clip 3",
+   "needs": "Same as 29 Dec."
+  },
+  {
+   "date": "2027-01-03",
+   "kind": "post",
+   "topic": "7-day current-affairs routine before your interview (mentor advice; no news claims)"
+  },
+  {
+   "date": "2027-01-03",
+   "kind": "short",
+   "topic": "Your first 30 seconds in the interview room: walk in, greet, sit, breathe (mentor tip)"
+  },
+  {
+   "date": "2027-01-05",
+   "kind": "short",
+   "topic": "How to handle a question you don't know (mentor tip)"
+  },
+  {
+   "date": "2027-01-06",
+   "kind": "post",
+   "topic": "Last Rs 99 push: practise with a panel before your interview. After this, no selling until interviews end.",
+   "moved": "from 7 Jan: first interview is 9 Jan, last sales push 3 days before"
+  },
+  {
+   "date": "2027-01-07",
+   "kind": "post",
+   "topic": "Interview-day checklist: reach early, carry what IIMB's interview email lists, calm first 30 seconds (no invented requirements)",
+   "moved": "from 6 Jan (swapped with the last Rs 99 push); no selling, only All the best"
+  }
+ ]
 }
