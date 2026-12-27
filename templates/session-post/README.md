@@ -1,11 +1,20 @@
-# Student session posts (regular series format)
+# Student live-session posts (regular series format)
 
-Owner-approved regular format for live sessions with IIM students (first used for Chayan, IIM Shillong, 27 Dec 2026).
-Cream background, Fraunces title with one purple italic word, tilted photo print, handwritten campus note,
-name/college + time card, 3 point tiles. Always use this format for this series (no new-vs-old options needed).
+The owner's regular format for live sessions with IIM students, square 1080x1080
+(earlier examples: Vidit Garg 6 Dec, Shreyansh 20 Dec; rebuilt as a template for Chayan, 27 Dec 2026).
+
+Layout: light grey background, red dot + "EXCLUSIVE LIVE SESSION" and the purple "FOR IPM CAREERS STUDENTS" chip,
+Fraunces title with yellow highlighter on the key words and one italic word, TODAY + big time on the left,
+photo in a circle with a dashed ring, handwritten "Bring your doubts. Ask <name> live!" with an arrow,
+purple bottom band with a yellow top line, name + college on the left, white IPM Careers logo on the right.
+Always use this format for this series. No old-vs-new options needed.
 
 Make one: copy `example.json`, change the fields, then
-`node tools/make-session.mjs my-session.json /tmp/somewhere`
+`node tools/make-session.mjs my-session.json /some/out/dir`
+It writes the poster PNG and a WhatsApp group message.
 
-Rules: photo file stays outside the repo. Only write the student's name and college (never "IPM Careers alumnus").
-No em dashes. Sessions are for enrolled students, so no selling on the poster.
+Framing the photo: `circle` is {cx, cy, d} in poster pixels. `photo_size` and `photo_pos` are CSS
+background-size / background-position values inside the circle (e.g. "1250px auto", "-375px -960px").
+
+Rules: the photo file stays outside this repo. Write only the student's name and college
+(never "IPM Careers alumnus"). No em dashes. Sessions are for enrolled students, so no selling on the poster.

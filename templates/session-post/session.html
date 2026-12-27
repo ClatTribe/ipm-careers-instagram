@@ -1,58 +1,57 @@
-<!doctype html><html><head><meta charset="utf-8"><style>
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Student live-session post, regular series format, 1080x1080. Filled by tools/make-session.mjs via window.fill(S). -->
+<style>
 @font-face{font-family:Fraunces;src:url(../../public/fonts/fraunces.woff2);font-weight:100 900}
 @font-face{font-family:Fraunces;src:url(../../public/fonts/fraunces-italic.woff2);font-weight:100 900;font-style:italic}
 @font-face{font-family:Inter;src:url(../../public/fonts/inter.woff2);font-weight:100 900}
 @font-face{font-family:Hand;src:url(../../public/fonts/shantell-sans.woff2);font-weight:300 800}
 *{margin:0;padding:0;box-sizing:border-box}
-body{width:1080px;height:1350px;background:#F8F5EE;font-family:Inter;color:#1E1A13;overflow:hidden;position:relative}
-.glow{position:absolute;inset:0;background:radial-gradient(900px 520px at 100% 0%,rgba(233,164,37,.16),transparent 60%),radial-gradient(800px 500px at 0% 100%,rgba(137,55,131,.08),transparent 60%)}
-.top{position:absolute;left:80px;right:80px;top:60px;display:flex;justify-content:space-between;align-items:center}
-.top img{height:74px}
-.pill{font:700 22px Inter;letter-spacing:.12em;color:#893783;background:#F3E6F1;padding:12px 22px;border-radius:999px;display:flex;align-items:center;gap:10px}
-.pill i{width:12px;height:12px;border-radius:50%;background:#C53030;display:block}
-.k{position:absolute;left:80px;top:205px;font:700 24px Inter;letter-spacing:.14em;color:#B8730A}
-h1{position:absolute;left:80px;top:248px;width:520px;font:800 80px/1.0 Fraunces;letter-spacing:-.02em}
-h1 em{font-style:italic;color:#893783;font-weight:700}
-.sub{position:absolute;left:80px;top:540px;width:480px;font:500 30px/1.4 Inter;color:#57524A}
-.ph{position:absolute;right:70px;top:200px;width:380px;height:560px;border-radius:28px;overflow:hidden;box-shadow:0 16px 48px rgba(0,0,0,.14);transform:rotate(2deg);border:10px solid #fff}
-.ph img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
-.note{position:absolute;right:120px;top:735px;background:#F7E8C8;font:600 30px Hand;color:#1E1A13;padding:10px 22px;border-radius:10px;transform:rotate(-3deg);box-shadow:0 6px 16px rgba(0,0,0,.08)}
-.who{position:absolute;left:80px;top:850px;right:80px;background:#fff;border-radius:24px;box-shadow:0 4px 16px rgba(0,0,0,.06);padding:34px 40px;display:flex;justify-content:space-between;align-items:center}
-.who .n{font:800 56px Fraunces}
-.who .c{font:600 28px Inter;color:#57524A;margin-top:6px}
-.t{text-align:right}
-.t .h{font:800 64px Fraunces;color:#893783}
-.t .d{font:600 26px Inter;color:#8B857B;letter-spacing:.06em;margin-top:4px}
-.list{position:absolute;left:80px;right:80px;top:1080px;display:flex;gap:16px}
-.list div{flex:1;background:#FBF9F3;border:2px solid #F2EEE4;border-radius:18px;padding:20px 22px;font:600 25px/1.3 Inter;color:#1E1A13}
-.list b{display:block;font:800 22px Inter;color:#B8730A;margin-bottom:6px;letter-spacing:.08em}
-.foot{position:absolute;left:80px;right:80px;bottom:50px;font:500 24px Inter;color:#8B857B;display:flex;justify-content:space-between}
-</style></head><body><div class="glow"></div>
-<div class="top"><img src="../../public/brand/logo-full.png"><div class="pill"><i></i><span id="pill"></span></div></div>
-<div class="k" id="kicker"></div>
+body{width:1080px;height:1080px;overflow:hidden;position:relative;font-family:Inter;color:#2A1338;
+ background:radial-gradient(900px 700px at 70% 45%,#EDEDED,#DCDCDC)}
+.tag{position:absolute;left:54px;top:56px;display:flex;align-items:center;gap:18px}
+.live{display:flex;align-items:center;gap:12px;font:700 22px Inter;letter-spacing:.2em;color:#5B1F5E}
+.live i{width:16px;height:16px;border-radius:50%;background:#E5322D;box-shadow:0 0 0 5px rgba(229,50,45,.18)}
+.chip{background:#5B1F5E;color:#fff;font:700 19px Inter;letter-spacing:.1em;padding:9px 16px;border-radius:6px}
+h1{position:absolute;left:52px;top:100px;width:980px;font:700 88px/1.02 Fraunces;letter-spacing:-.02em;color:#2A1338}
+h1 em{font-style:italic;font-weight:500}
+h1 mark{background:linear-gradient(180deg,transparent 52%,#F2B92B 52%,#F2B92B 88%,transparent 88%);color:inherit;padding:0 6px;margin:0 -6px}
+.ring{position:absolute;border:3px dashed rgba(91,31,94,.28);border-radius:50%}
+.ph{position:absolute;border-radius:50%;background-repeat:no-repeat;box-shadow:0 18px 50px rgba(0,0,0,.18)}
+.when{position:absolute;left:56px;top:430px}
+.when .k{font:700 22px Inter;letter-spacing:.2em;color:#5B1F5E}
+.when .t{font:800 128px/1 Fraunces;letter-spacing:-.03em;margin-top:6px;white-space:nowrap}
+.when .t small{font:700 40px Fraunces;letter-spacing:0;margin-left:6px}
+.when .d{font:600 26px Inter;margin-top:8px}
+.when .u{width:70px;height:4px;background:#5B1F5E;margin-top:26px;border-radius:2px}
+.note{position:absolute;font:600 30px/1.2 Hand;color:#5B1F5E;width:240px}
+.arrow{position:absolute}
+.band{position:absolute;left:0;right:0;bottom:0;height:155px;background:#5B1F5E;border-top:7px solid #F2B92B}
+.band .n{position:absolute;left:56px;top:26px;font:700 50px Fraunces;color:#fff}
+.band .c{position:absolute;left:58px;top:96px;font:600 24px Inter;color:#fff}
+.band img{position:absolute;right:58px;top:36px;height:80px}
+</style></head><body>
+<div class="tag"><div class="live"><i></i><span id="pill">EXCLUSIVE LIVE SESSION</span></div><div class="chip" id="chip">FOR IPM CAREERS STUDENTS</div></div>
 <h1 id="title"></h1>
-<div class="sub" id="sub"></div>
-<div class="ph"><img id="photo"></div>
+<div class="ring" id="ring"></div><div class="ph" id="ph"></div>
+<div class="when"><div class="k" id="k">TODAY</div><div class="t" id="t"></div><div class="d" id="d"></div><div class="u"></div></div>
 <div class="note" id="note"></div>
-<div class="who"><div><div class="n" id="name"></div><div class="c" id="college"></div></div><div class="t"><div class="h" id="time"></div><div class="d" id="date"></div></div></div>
-<div class="list" id="points"></div>
-<div class="foot"><span id="foot1"></span><span id="foot2"></span></div>
+<svg class="arrow" id="arrow" width="90" height="110" viewBox="0 0 90 110"><path d="M10 6 C 60 14, 78 50, 62 96" fill="none" stroke="#5B1F5E" stroke-width="4" stroke-linecap="round"/><path d="M46 84 L62 98 L72 78" fill="none" stroke="#5B1F5E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<div class="band"><div class="n" id="name"></div><div class="c" id="college"></div><img src="../../public/brand/logo-white.png"></div>
 <script>
-// Filled by tools/make-session.mjs via window.S (see templates/session-post/README.md)
 window.fill=function(S){
   const $=id=>document.getElementById(id);
-  $('pill').textContent=S.pill||'LIVE TONIGHT';
-  $('kicker').textContent=S.kicker||'STUDENT SESSION';
-  $('title').innerHTML=S.title; $('sub').textContent=S.sub||'';
-  $('photo').src=S.photo; if(S.photo_pos) $('photo').style.objectPosition=S.photo_pos;
-  $('note').textContent=S.note||('from the '+S.college+' campus');
+  $('title').innerHTML=S.title;
+  // photo circle: S.circle = {cx, cy, d}; S.photo_size / S.photo_pos frame the face inside it
+  const c=S.circle||{cx:650,cy:615,d:620};
+  Object.assign($('ph').style,{left:(c.cx-c.d/2)+'px',top:(c.cy-c.d/2)+'px',width:c.d+'px',height:c.d+'px',
+    backgroundImage:`url("${S.photo}")`,backgroundSize:S.photo_size||'cover',backgroundPosition:S.photo_pos||'50% 30%'});
+  const r=c.d+44; Object.assign($('ring').style,{left:(c.cx-r/2)+'px',top:(c.cy-r/2)+'px',width:r+'px',height:r+'px'});
+  const [hm,ap]=S.time.split(' '); $('t').innerHTML=hm.replace(/:00$/,'')+'<small>'+ap+'</small>';
+  $('d').textContent=S.date_short;
+  $('note').innerHTML=S.note||('Bring your doubts.<br>Ask '+S.name.split(' ')[0]+' live!');
+  const n=S.note_at||{x:760,y:150}; Object.assign($('note').style,{left:n.x+'px',top:n.y+'px'});
+  Object.assign($('arrow').style,{left:(n.x+90)+'px',top:(n.y+110)+'px'});
   $('name').textContent=S.name; $('college').textContent=S.college;
-  $('time').textContent=S.time; $('date').textContent=S.date;
-  $('points').innerHTML=(S.points||[]).slice(0,3).map((p,i)=>'<div><b>0'+(i+1)+'</b>'+p+'</div>').join('');
-  $('foot1').textContent=S.foot1||'Link shared in the group before '+S.time.replace(':00','');
-  $('foot2').textContent=S.foot2||'Bring your questions';
-  // shrink a long title so it never runs into the photo
-  const h=$('title'); let fs=80; while(h.scrollHeight>290&&fs>56){fs-=4;h.style.fontSize=fs+'px';}
+  const h=$('title'); let fs=88; while(h.scrollHeight>200&&fs>60){fs-=4;h.style.fontSize=fs+'px';}
 };
-</script>
-</body></html>
+</script></body></html>

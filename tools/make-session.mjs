@@ -1,4 +1,4 @@
-// Student session poster (regular format, 1080x1350) + WhatsApp message.
+// Student session poster (regular format, 1080x1080) + WhatsApp message.
 // Usage: node tools/make-session.mjs <session.json> [outDir]
 // The photo path in the JSON should point OUTSIDE this repo (real people's photos stay private).
 import { launchBrowser } from './browser.mjs';
@@ -10,7 +10,7 @@ fs.mkdirSync(out, { recursive: true });
 S.photo = pathToFileURL(path.resolve(S.photo)).href;
 const slug = (S.name + '-' + (S.day || 'session')).toLowerCase().replace(/[^a-z0-9]+/g, '-');
 const b = await launchBrowser();
-const p = await b.newPage({ viewport: { width: 1080, height: 1350 } });
+const p = await b.newPage({ viewport: { width: 1080, height: 1080 } });
 await p.goto(pathToFileURL(path.join(root, 'templates/session-post/session.html')).href);
 await p.evaluate(s => window.fill(s), S);
 await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(400);
