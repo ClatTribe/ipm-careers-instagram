@@ -41,4 +41,5 @@
 - IIM Bangalore's UG programme is BSc (Hons) Data Science / Economics, not a BBA.
 
 ## Presenter names (owner, 26 Dec)
-- The presenter in the striped navy sweater (JEE vs IPMAT, Viral IPMAT Advice Rated) is **Dr. Manish Dikshit**. Always spell it Dikshit (not Dixit) and never call him Vivek sir. Check the presenter's name against the script or edit prompt before writing any caption, description or lower third.
+- **Vivek is always "Vivek bhaiya", never "Vivek sir"** (owner, 27 Dec). We are building him as a big brother every student can connect with and look up to, not a teacher figure. This applies everywhere: titles, descriptions, pinned comments, captions, on-screen text, thumbnails, posts, emails, WhatsApp messages and voice scripts ("Vivek bhaiya" in Hinglish too). Other presenters keep their own titles (Dr. Manish Dikshit, Deepak Sir).
+- The presenter in the striped navy sweater (JEE vs IPMAT, Viral IPMAT Advice Rated) is **Dr. Manish Dikshit**. Always spell it Dikshit (not Dixit) and never call him Vivek or Vivek bhaiya. Check the presenter's name against the script or edit prompt before writing any caption, description or lower third.
