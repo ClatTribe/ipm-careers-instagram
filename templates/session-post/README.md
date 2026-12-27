@@ -18,3 +18,7 @@ background-size / background-position values inside the circle (e.g. "1250px aut
 
 Rules: the photo file stays outside this repo. Write only the student's name and college
 (never "IPM Careers alumnus"). No em dashes. Sessions are for enrolled students, so no selling on the poster.
+
+Full-photo mode (keeps a campus sign or logo in the picture): add `"frame": {"x":640,"y":300,"w":390,"h":610}`
+instead of `circle`, with `"photo_pos": "50% 0%"`, and move the note to the left
+(`"note_at": {"x":330,"y":455}, "arrow_dx":150, "arrow_dy":120, "arrow_rot":-95`).
