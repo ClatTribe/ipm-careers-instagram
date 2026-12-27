@@ -1,0 +1,16 @@
+{
+  "name": "Chayan",
+  "college": "IIM Shillong",
+  "day": "2026-12-27",
+  "title": "Your IPMAT <em>Quant</em> game plan",
+  "title_plain": "Your IPMAT Quant Game Plan",
+  "about": "how to plan your Quant prep for IPMAT",
+  "sub": "What to study first, what to skip, and how to pick the right questions on exam day.",
+  "time": "10:00 PM",
+  "date": "TODAY · SUN 27 DEC",
+  "date_long": "Today, Sunday 27 Dec",
+  "points": ["Topic priority list", "Accuracy over attempts", "Your doubts, live"],
+  "points_long": ["Which Quant topics to study first", "What you can safely skip", "How to pick the right questions on exam day", "Live doubt solving"],
+  "photo": "/path/outside/repo/photo.jpg",
+  "photo_pos": "50% 20%"
+}
