@@ -1,0 +1,91 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:A;src:url(Anton-400.woff2)}@font-face{font-family:P;font-weight:800;src:url(pop800.woff2)}@font-face{font-family:P;font-weight:900;src:url(pop900.woff2)}@font-face{font-family:C;font-weight:700;src:url(Caveat-700n.woff2)}
+@font-face{font-family:IS;font-style:italic;src:url(InstrumentSerif-400i.woff2)}@font-face{font-family:IS;src:url(InstrumentSerif-400n.woff2)}@font-face{font-family:G;font-weight:700;src:url(SpaceGrotesk-700.woff2)}@font-face{font-family:M;font-weight:800;src:url(JetBrainsMono-800.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:var(--h);overflow:hidden}
+.s{display:none;position:relative;width:1080px;height:var(--h);padding:90px 84px 80px;flex-direction:column}
+.s.on{display:flex}
+.foot{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;font-family:P;font-weight:800;font-size:26px;opacity:.7}
+.num{font-family:A;font-size:40px;opacity:.9}
+/* ===== OLD (graph paper, approved Rohtak style) ===== */
+.old .s{background:url(paper.png) center/cover;color:#151515}
+.old .pill{align-self:flex-start;font-family:P;font-weight:800;font-size:32px;letter-spacing:2px;padding:10px 26px;border-radius:40px;background:#e5322d;color:#fff}
+.old .big{font-family:A;font-size:150px;line-height:1;margin-top:60px}
+.old .sub{font-family:P;font-weight:800;font-size:46px;margin-top:30px}
+.old .chips{display:flex;gap:18px;margin-top:60px;flex-wrap:wrap}
+.old .chip{font-family:A;font-size:56px;padding:14px 28px;border-radius:18px;background:#151515;color:#fff}
+.old .chip.f{background:#e5322d}.old .chip.h{background:#FFC93C;color:#151515}
+.old .q{font-family:A;font-size:104px;line-height:1.06;margin-top:56px}
+.old .vd{align-self:flex-start;font-family:A;font-size:84px;padding:6px 34px 2px;border-radius:16px;margin-top:44px;transform:rotate(-3deg);color:#fff}
+.old .vd.fake{background:#e5322d}.old .vd.half{background:#FFC93C;color:#151515}
+.old .txt{font-family:P;font-weight:800;font-size:40px;line-height:1.42;margin-top:44px}
+.old .take{font-family:C;font-size:66px;color:#1d4ed8;transform:rotate(-2deg);margin-top:26px;align-self:flex-start}
+.old .list{margin-top:34px;display:flex;flex-direction:column;gap:14px}
+.old .it{display:flex;justify-content:space-between;align-items:center;border-top:3px dashed rgba(120,110,90,.45);padding-top:14px;font-family:P;font-weight:800;font-size:32px}
+.old .it em{font-style:normal;font-family:A;font-size:40px;margin-right:10px}
+.old .it b{font-family:A;font-weight:400;font-size:40px;padding:4px 16px;border-radius:10px;color:#fff;white-space:nowrap}
+.old .it b.fake{background:#e5322d}.old .it b.half{background:#FFC93C;color:#151515}
+.old .note{font-family:C;font-size:52px;color:#1d4ed8;transform:rotate(-2deg);margin-top:26px}
+.old.sq .s{padding:64px 76px 56px}.old.sq .q{font-size:84px;margin-top:36px}.old.sq .vd{margin-top:28px;font-size:70px}.old.sq .txt{font-size:34px;margin-top:28px}.old.sq .take{font-size:54px;margin-top:14px}
+.old.sq .big{font-size:120px;margin-top:40px}.old.sq .chips{margin-top:40px}.old.sq .list{gap:10px;margin-top:24px}.old.sq .it{font-size:28px;padding-top:10px}.old.sq .it em,.old.sq .it b{font-size:32px}.old.sq .note{font-size:46px;margin-top:18px}
+.old .cn{font-family:C;font-size:64px;color:#1d4ed8;transform:rotate(-3deg);margin-top:80px;align-self:flex-start}.new .cn{display:none}
+/* ===== NEW (verdict colour blocks) ===== */
+.new .s{color:#fff;background:#14213D}
+.new .s.fake{background:#D93A2B}.new .s.half{background:#E89A10}
+.new .s:before{content:"";position:absolute;inset:34px;border:2px solid rgba(255,255,255,.35);border-radius:26px;pointer-events:none}
+.new .pill{align-self:flex-start;font-family:M;font-weight:800;font-size:30px;letter-spacing:4px;color:#fff;opacity:.9}
+.new .big{font-family:A;font-size:170px;line-height:.98;margin-top:70px;letter-spacing:1px}
+.new .sub{font-family:IS;font-style:italic;font-size:84px;margin-top:20px;color:#FFC93C}
+.new .chips{display:flex;flex-direction:column;gap:16px;margin-top:70px}
+.new .chip{align-self:flex-start;font-family:A;font-size:70px;padding:8px 30px 4px;border-radius:12px;background:#fff;color:#14213D}
+.new .chip.f{background:#D93A2B;color:#fff}.new .chip.h{background:#E89A10;color:#fff}.new .chip.r{background:transparent;border:4px solid #fff;color:#fff}
+.new .q{font-family:IS;font-style:italic;font-size:100px;line-height:1.02;margin-top:50px}
+.new .vd{position:absolute;right:60px;bottom:180px;font-family:A;font-size:250px;line-height:.85;color:transparent;-webkit-text-stroke:4px rgba(255,255,255,.55);text-align:right;width:960px}
+.new .vd.half{font-size:200px}
+.new .txt{background:#fff;color:#14213D;border-radius:24px;padding:34px 40px;font-family:G;font-weight:700;font-size:40px;line-height:1.35;margin-top:44px;position:relative;z-index:2;box-shadow:0 18px 40px rgba(0,0,0,.18)}
+.new .take{font-family:A;font-size:66px;margin-top:30px;position:relative;z-index:2}
+.new .foot{font-family:G;opacity:.85;position:relative;z-index:2}
+.new .list{margin-top:36px;display:flex;flex-direction:column;gap:16px}
+.new .it{display:flex;justify-content:space-between;align-items:center;font-family:G;font-weight:700;font-size:34px;border-bottom:2px solid rgba(255,255,255,.18);padding-bottom:14px}
+.new .it em{font-style:normal;font-family:A;font-size:40px;color:#FFC93C;margin-right:10px}
+.new .it b{font-family:A;font-weight:400;font-size:38px;padding:4px 16px 2px;border-radius:8px;white-space:nowrap}
+.new .it b.fake{background:#D93A2B}.new .it b.half{background:#E89A10}
+.new .note{font-family:IS;font-style:italic;font-size:62px;color:#FFC93C;margin-top:34px}
+.new.sq .s{padding:64px 76px 56px}.new.sq .q{font-size:80px;margin-top:30px}.new.sq .txt{font-size:33px;padding:26px 32px;margin-top:30px}.new.sq .take{font-size:54px;margin-top:20px}.new.sq .vd{bottom:120px;font-size:190px}.new.sq .vd.half{font-size:150px}
+.new.sq .big{font-size:130px;margin-top:40px}.new.sq .chips{margin-top:40px;flex-direction:row;flex-wrap:wrap}.new.sq .chip{font-size:56px}.new.sq .list{gap:8px;margin-top:20px}.new.sq .it{font-size:28px;padding-bottom:8px}.new.sq .it em,.new.sq .it b{font-size:32px}.new.sq .note{font-size:48px;margin-top:16px}
+</style></head><body>
+<div class="s cov"><div class="pill">DR. MANISH DIKSHIT RATES</div>
+<div class="big">8 VIRAL<br>IPMAT ADVICES</div><div class="sub">Real, half real or fake?</div>
+<div class="chips"><span class="chip f">4 FAKE</span><span class="chip h">4 HALF REAL</span><span class="chip r">0 REAL</span></div><div class="cn">How many did you believe? Swipe →</div>
+<div class="foot"><span>Swipe →</span><span class="num">1/10</span></div></div>
+<div class="s adv half"><div class="pill">VIRAL ADVICE #8</div><div class="q">"Learn 50 tricks and you're done"</div>
+<div class="vd half">HALF REAL</div><div class="txt">Tricks only work on top of strong basics. Without the basics, a trick is half the knowledge.</div><div class="take">→ Basics first, tricks second</div>
+<div class="foot"><span>Dr. Manish Dikshit, IPM Careers</span><span class="num">2/10</span></div></div>
+<div class="s adv fake"><div class="pill">VIRAL ADVICE #7</div><div class="q">"You can't crack IPMAT without coaching"</div>
+<div class="vd fake">FAKE</div><div class="txt">Strong in VA and Maths from Class 11-12? You can prepare online, even from home. Coaching gives you direction, so no time is wasted.</div><div class="take">→ Coaching is not mandatory</div>
+<div class="foot"><span>Dr. Manish Dikshit, IPM Careers</span><span class="num">3/10</span></div></div>
+<div class="s adv fake"><div class="pill">VIRAL ADVICE #6</div><div class="q">"Not started in Class 11? Too late"</div>
+<div class="vd fake">FAKE</div><div class="txt">In Class 11 now, you still have about 16-17 months. Good IPMAT prep needs at least 13-14 months.</div><div class="take">→ You have enough time</div>
+<div class="foot"><span>Dr. Manish Dikshit, IPM Careers</span><span class="num">4/10</span></div></div>
+<div class="s adv fake"><div class="pill">VIRAL ADVICE #5</div><div class="q">"Finish the syllabus first, mocks later"</div>
+<div class="vd fake">FAKE</div><div class="txt">Start mocks once 20-30% of the syllabus is done. Early mocks show you the real exam level while there is still time to fix it.</div><div class="take">→ Start mocks early</div>
+<div class="foot"><span>Dr. Manish Dikshit, IPM Careers</span><span class="num">5/10</span></div></div>
+<div class="s adv half"><div class="pill">VIRAL ADVICE #4</div><div class="q">"Practise 100 questions every day"</div>
+<div class="vd half">HALF REAL</div><div class="txt">20-30 questions with full analysis beat 100 with none. Check why each one went wrong: time, concept or depth.</div><div class="take">→ Fewer questions, full analysis</div>
+<div class="foot"><span>Dr. Manish Dikshit, IPM Careers</span><span class="num">6/10</span></div></div>
+<div class="s adv half"><div class="pill">VIRAL ADVICE #3</div><div class="q">"Attempt what you know, guess the rest"</div>
+<div class="vd half">HALF REAL</div><div class="txt">Fine in the Short Answer section, where a wrong answer costs nothing. Not in MCQs, where it is +4 / -1.</div><div class="take">→ Guess in SA, never in MCQ</div>
+<div class="foot"><span>Dr. Manish Dikshit, IPM Careers</span><span class="num">7/10</span></div></div>
+<div class="s adv half"><div class="pill">VIRAL ADVICE #2</div><div class="q">"Board marks don't matter"</div>
+<div class="vd half">HALF REAL</div><div class="txt">IIM Indore does not count board marks, but other IIMs give them weightage, and interviews look at your academics.</div><div class="take">→ Keep your academics strong</div>
+<div class="foot"><span>Dr. Manish Dikshit, IPM Careers</span><span class="num">8/10</span></div></div>
+<div class="s adv fake"><div class="pill">VIRAL ADVICE #1</div><div class="q">"Skip VA for now, do it later"</div>
+<div class="vd fake">FAKE</div><div class="txt">Quant can be pushed up to the sectional cutoff in a few months. VA can't be fixed in the last 2-3 months. The biggest myth of all.</div><div class="take">→ Start VA from day 1</div>
+<div class="foot"><span>Dr. Manish Dikshit, IPM Careers</span><span class="num">9/10</span></div></div>
+<div class="s last"><div class="pill">THE FINAL SCORE</div><div class="list"><div class="it"><span><em>#8</em> Learn 50 tricks and you're done</span><b class="half">HALF REAL</b></div><div class="it"><span><em>#7</em> You can't crack IPMAT without coaching</span><b class="fake">FAKE</b></div><div class="it"><span><em>#6</em> Not started in Class 11? Too late</span><b class="fake">FAKE</b></div><div class="it"><span><em>#5</em> Finish the syllabus first, mocks later</span><b class="fake">FAKE</b></div><div class="it"><span><em>#4</em> Practise 100 questions every day</span><b class="half">HALF REAL</b></div><div class="it"><span><em>#3</em> Attempt what you know, guess the rest</span><b class="half">HALF REAL</b></div><div class="it"><span><em>#2</em> Board marks don't matter</span><b class="half">HALF REAL</b></div><div class="it"><span><em>#1</em> Skip VA for now, do it later</span><b class="fake">FAKE</b></div></div>
+<div class="note">Which one did you believe? Comment 👇</div>
+<div class="foot"><span>Full video on our YouTube channel</span><span class="num">10/10</span></div></div>
+<script>
+const q=new URLSearchParams(location.search);document.documentElement.style.setProperty('--h',q.get('h')+'px');document.body.className=q.get('t')+(q.get('h')=='1080'?' sq':'');
+[...document.querySelectorAll('.s')][+q.get('i')].classList.add('on');
+</script></body></html>
