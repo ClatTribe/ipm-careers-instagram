@@ -2,6 +2,9 @@
 - English. Warm, peer-mentor tone. Short lines. No corporate words, no exclamation-mark spam.
 - **No em dashes or en dashes** anywhere (slides, captions). `tools/check.mjs` blocks them.
 - Write **IIM B UGAT** (not "IIM B UG"). IPMAT Indore, IPMAT Rohtak and JIPMAT are different exams; never mix them.
+- **IPMAT is NOT an OMR exam** (owner, 30 Dec 2026). IPMAT Indore, IPMAT Rohtak and JIPMAT are computer-based tests
+  (CBT). Never show OMR sheets, pencil-filled bubbles or pen-and-paper answer sheets as the IPMAT exam, in any post,
+  reel, thumbnail or caption. For exam-style visuals use a CBT screen (question palette, timer, "Save & Next").
 - **No invented numbers, ranks, results or dates.** Every fact goes in `claims` with its source. A source that starts
   with `VERIFY` blocks posting until a person checks it.
 - PYQs: only questions marked verified in the portal bank; the answer must match the bank.
