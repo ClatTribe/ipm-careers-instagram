@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-31",
+ "content": {
+  "type": "images",
+  "design": "Cue cards (option B, approved 18 Dec 2026); source HTML in templates/post-cuecards/p31-*.html",
+  "images": [
+   "media/posts/2026-12-31/slide-1.png",
+   "media/posts/2026-12-31/slide-2.png",
+   "media/posts/2026-12-31/slide-3.png",
+   "media/posts/2026-12-31/slide-4.png",
+   "media/posts/2026-12-31/slide-5.png",
+   "media/posts/2026-12-31/slide-6.png",
+   "media/posts/2026-12-31/slide-7.png"
+  ]
+ },
+ "caption": "Can you explain GDP in one line? 🎓\n\nIIM Bangalore's UG programmes are B.Sc. (Hons) Data Science and B.Sc. (Hons) Economics, so be ready to explain the basics of both clearly.\n\nSwipe for 10 terms with one-line definitions and an example each:\nEconomics: GDP, inflation, opportunity cost, repo rate, fiscal deficit\nData: median, standard deviation, correlation, regression, sample\n\n(Tip from IPM Careers mentors: say each one out loud and add your own example.)\n\nWhich term would you find hardest to explain? Comment the number 👇\n\n₹99 IIMB Interview Prep: ipmcareer.com/iimb-interview-prep\n\n#IIMBangalore #IIMBUG #IPMCareers",
+ "yt_caption": "Can you explain GDP in one line? 🎓\n\nIIM Bangalore's UG programmes are B.Sc. (Hons) Data Science and B.Sc. (Hons) Economics, so be ready to explain the basics of both clearly.\n\nSwipe for 10 terms with one-line definitions and an example each:\nEconomics: GDP, inflation, opportunity cost, repo rate, fiscal deficit\nData: median, standard deviation, correlation, regression, sample\n\n(Tip from IPM Careers mentors: say each one out loud and add your own example.)\n\nWhich term would you find hardest to explain? Comment the number 👇\n\n₹99 IIMB Interview Prep: https://ipmcareer.com/iimb-interview-prep\n\n#IIMBangalore #IIMBUG #IPMCareers",
+ "claims": [
+  {"claim": "IIMB UG offers B.Sc. (Hons) Data Science and B.Sc. (Hons) Economics", "source": "IIMB UG Admission Procedure 2027-31, https://ug.iimb.ac.in/wp-content/uploads/2026/10/UG-Admissions-Process_2026.pdf"},
+  {"claim": "GDP, inflation, opportunity cost, fiscal deficit definitions", "source": "NCERT Class 12 Introductory Macroeconomics and Class 11/12 Introductory Microeconomics (standard textbook definitions)"},
+  {"claim": "Repo rate: rate at which the RBI lends short-term funds to banks; a higher repo rate usually makes loans costlier", "source": "RBI glossary and monetary policy explainers, https://www.rbi.org.in"},
+  {"claim": "Median, standard deviation, correlation (-1 to +1), regression, sample definitions; median example (mean 58, median 50)", "source": "NCERT Class 11 Statistics for Economics; example worked out: (40+45+50+55+100)/5 = 58"},
+  {"claim": "Say each term out loud and add your own example", "source": "IPM Careers mentor material, labelled as a mentor tip (not an IIMB rule)"}
+ ]
+}
